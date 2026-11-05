@@ -7,3 +7,4 @@ CSC545/CSE451, Section 2, Autumn 2026
 - [[Meeting Minutes]]
 - [[Sprint History]]
 - [[SRS]]
+- [[SDS]]
