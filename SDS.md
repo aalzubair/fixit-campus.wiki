@@ -36,12 +36,21 @@ One narrative per functional requirement, with a main success scenario and alter
 | UC-21 | Browse Existing Complaints | FR-21 |
 
 ## 2. Use case diagram
-![Use case diagram](https://github.com/aalzubair/campus-complaint-system/blob/main/docs/diagrams/UseCase.png?raw=true)
+The use case diagram is split into three parts.
+
+**Part 1: account and notifications**
+![Use case diagram, part 1](https://github.com/aalzubair/campus-complaint-system/blob/main/docs/diagrams/UcAccountNotifications.png?raw=true)
+
+**Part 2: complainants**
+![Use case diagram, part 2](https://github.com/aalzubair/campus-complaint-system/blob/main/docs/diagrams/UcComplainant.png?raw=true)
+
+**Part 3: maintenance and administration**
+![Use case diagram, part 3](https://github.com/aalzubair/campus-complaint-system/blob/main/docs/diagrams/UcMaintenanceAdministration.png?raw=true)
 
 ## 3. State diagrams
 
 ### 3.1 Complaint
-![Complaint state diagram](https://github.com/aalzubair/campus-complaint-system/blob/main/docs/diagrams/ComplaintState.png?raw=true)
+![Complaint state diagram](https://github.com/aalzubair/campus-complaint-system/blob/main/docs/diagrams/ComplaintStateDiagram.png?raw=true)
 
 | From | To | Trigger and guard | FR |
 |---|---|---|---|
