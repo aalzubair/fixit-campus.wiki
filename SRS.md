@@ -1,6 +1,6 @@
 <html><head></head><body><h1>Software Requirements Specification (SRS)</h1>
 <p><strong>Project:</strong> Campus Complaint &amp; Maintenance System
-<strong>Course:</strong> CSC545 (CSE451), Section 2, Autumn 2026
+<strong>Course:</strong> CSC545/CSE451, Section 2, Autumn 2026
 <strong>Source files (PDF and LaTeX):</strong> <a href="https://github.com/aalzubair/campus-complaint-system/tree/main/docs/srs">docs/srs</a></p>
 <p>The requirements are written as user stories with Given-When-Then confirmations. This Wiki holds the full SRS in three pages:</p>
 
