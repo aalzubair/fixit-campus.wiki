@@ -8,3 +8,4 @@ CSC545/CSE451, Section 2, Autumn 2026
 - [[Sprint History]]
 - [[SRS]]
 - [[SDS]]
+- [[Change Log]]
