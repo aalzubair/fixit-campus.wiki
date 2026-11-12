@@ -5,7 +5,6 @@ CSC545/CSE451, Section 2, Autumn 2026
 
 ## Contents
 - [[Meeting Minutes]]
-- [[Sprint History]]
 - [[SRS]] | [[SRS Functional Requirements]] | [[SRS Non-Functional Requirements]]
 - [[SDS]]
 - [[Coding Standards]] 
