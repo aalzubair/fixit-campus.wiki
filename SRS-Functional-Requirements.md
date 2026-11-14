@@ -60,6 +60,10 @@ As a registered user (student, faculty member, maintenance staff, supervisor, or
 
 6.  **Given** my account was locked 15 minutes ago, **When** I enter my correct IUB ID number and password, **Then** I am logged in and see the home page for my role.
 
+7.  **Given** my IUB ID number is no longer in the university records, **When** I try to log in, **Then** the system rejects the login and displays “Your account is no longer active. Please contact the university administration.”
+
+8.  **Given** my role in the university records has changed since I registered, **When** I log in, **Then** I see the home page for my current role.
+
 ### FR-03: Log out
 
 **User Story**
@@ -96,7 +100,7 @@ As a registered user (student, faculty member, maintenance staff, supervisor, or
 
 7.  **Given** my password was changed, **When** I try to log in with the old password, **Then** the system rejects the login.
 
-8.  **Given** I enter an IUB ID number that is not registered, **When** I ask for a password reset, **Then** the system displays “If this ID is registered, a one-time password has been sent.”
+8.  **Given** I enter an IUB ID number that is not registered or is no longer in the university records, **When** I ask for a password reset, **Then** the system displays “If this ID is registered, a one-time password has been sent.”
 
 9.  **Given** I received the OTP, **When** I enter the correct OTP and a new password shorter than 8 characters, **Then** the system rejects it and displays “Password must be at least 8 characters.”
 
