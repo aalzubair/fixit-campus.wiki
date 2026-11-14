@@ -1,7 +1,9 @@
 <html><head></head><body><h1>Software Requirements Specification (SRS)</h1>
-<p><strong>Project:</strong> Campus Complaint &amp; Maintenance System
-<strong>Course:</strong> CSC545/CSE451, Section 2, Autumn 2026
-<strong>Source files (PDF and LaTeX):</strong> <a href="https://github.com/aalzubair/campus-complaint-system/tree/main/docs/srs">docs/srs</a></p>
+<p><strong>Project:</strong> FixIt Campus (Campus Complaint &amp; Maintenance System)
+<strong>Version:</strong> 1.1 (12 November 2026)
+<strong>Course:</strong> CSC545 (CSE451), Section 2, Autumn 2026
+<strong>Source files (PDF and LaTeX):</strong> <a href="https://github.com/aalzubair/fixit-campus/tree/main/docs/srs">docs/srs</a>
+<strong>Changes to this document:</strong> [[Change Log]]</p>
 <p>The requirements are written as user stories with Given-When-Then confirmations. This Wiki holds the full SRS in three pages:</p>
 
 Page | Contents
@@ -14,7 +16,7 @@ SRS (this page) | 1 Introduction, 2 Overall Description
 <hr>
 <h1>1 Introduction</h1>
 <h2>1.1 Purpose</h2>
-<p>This SRS specifies the requirements of the Campus Complaint &amp; Maintenance System, a web-based system that lets students, faculty members, and administrators report campus facility problems and lets maintenance staff handle them, so that every complaint is tracked from report to resolution. It is the basis for design, development, and testing.</p>
+<p>This SRS specifies the requirements of FixIt Campus (the Campus Complaint &amp; Maintenance System), a web-based system that lets students, faculty members, and administrators report campus facility problems and lets maintenance staff handle them, so that every complaint is tracked from report to resolution. It is the basis for design, development, and testing.</p>
 <h2>1.2 Intended Audience</h2>
 <p>This SRS is written for the following readers:</p>
 <ul>
@@ -53,7 +55,7 @@ SRS (this page) | 1 Introduction, 2 Overall Description
 </li>
 </ul>
 <h2>1.4 Product Scope</h2>
-<p>The Campus Complaint &amp; Maintenance System is a web-based maintenance complaint management system for university campuses. It replaces in-person visits and informal reporting with one system where students, faculty members, and administrators report facility problems (broken fans, leaking taps, faulty wiring, damaged furniture), maintenance staff handle them, supervisors monitor delays, and the administration reviews complaint data to plan maintenance spending. It runs in a browser on desktop, tablet, or mobile, with no separate app to install. The system is developed as a course project within the semester schedule.</p>
+<p>FixIt Campus (the Campus Complaint &amp; Maintenance System) is a web-based maintenance complaint management system for university campuses. It replaces in-person visits and informal reporting with one system where students, faculty members, and administrators report facility problems (broken fans, leaking taps, faulty wiring, damaged furniture), maintenance staff handle them, supervisors monitor delays, and the administration reviews complaint data to plan maintenance spending. It runs in a browser on desktop, tablet, or mobile, with no separate app to install. The system is developed as a course project within the semester schedule.</p>
 <p><strong>What the system will do</strong></p>
 <ul>
 <li>
@@ -110,6 +112,9 @@ SRS (this page) | 1 Introduction, 2 Overall Description
 <li>
 <p>It does not let users delete notifications, and notifications do not expire.</p>
 </li>
+<li>
+<p>It does not delete or anonymize the complaint history of members who have left the university.</p>
+</li>
 </ul>
 <p><strong>Objectives and goals</strong></p>
 <ul>
@@ -144,6 +149,8 @@ The system holds IUB ID numbers, contact details, complaint descriptions, and ph
 If a dangerous problem stays unnoticed, a person may be injured. <em>Addressed by:</em> FR-05, FR-08, FR-11, FR-15, and the safety requirement in Section 3.2.</p>
 <p>Risk 3: Eligible users cannot register<br>
 Users without an IUB record or a registered email or mobile number (for example new students or contract staff) cannot use the system, so problems may go unreported. <em>Addressed by:</em> FR-01 Confirmation 4 and 7 (clear messages) and Assumptions 1 and 3 in Section 2.5.</p>
+<p>Risk 4: Former members keep access<br>
+People who have left the university (graduated students, and staff or faculty who resigned, retired, or whose contract ended) could still log in with an old account and see or file complaints. <em>Addressed by:</em> FR-02 Confirmation 7 and 8 (the IUB records are checked at every login) and Assumption 6 in Section 2.5.</p>
 <h1>2 Overall Description</h1>
 <h2>2.1 User Classes and Characteristics</h2>
 <p>Primary users use the system regularly. Secondary users use it occasionally or benefit from it indirectly. A buyer decides whether the product is adopted and may not use it daily. Registration (FR-01), login (FR-02), log out (FR-03) and password reset (FR-04) apply to all user classes. A complainant is a student, faculty member, or administrator who submits a complaint. A maintenance supervisor can see everything that maintenance staff can see.</p>
@@ -387,11 +394,16 @@ FR-05, FR-06 to FR-10, FR-18, FR-19, FR-21</p>
 <li>
 <p>Maintenance staff check the complaint list during working hours. <em>If false: complaints stay Open and trigger overdue alerts (FR-15).</em></p>
 </li>
+<li>
+<p>Members who leave the university (students who graduate, and staff or faculty who resign, retire, or finish a contract) are removed from, or marked inactive in, the IUB records. <em>If false: former members keep access (FR-02).</em></p>
+</li>
 </ol></body></html># Software Requirements Specification (SRS)
 
-**Project:** Campus Complaint & Maintenance System
+**Project:** FixIt Campus (Campus Complaint & Maintenance System)
+**Version:** 1.1 (12 November 2026)
 **Course:** CSC545 (CSE451), Section 2, Autumn 2026
-**Source files (PDF and LaTeX):** [[docs/srs](https://github.com/aalzubair/campus-complaint-system/tree/main/docs/srs)](https://github.com/aalzubair/campus-complaint-system/tree/main/docs/srs)
+**Source files (PDF and LaTeX):** [[docs/srs](https://github.com/aalzubair/fixit-campus/tree/main/docs/srs)](https://github.com/aalzubair/fixit-campus/tree/main/docs/srs)
+**Changes to this document:** [[Change Log]]
 
 The requirements are written as user stories with Given-When-Then confirmations. This Wiki holds the full SRS in three pages:
 
@@ -407,7 +419,7 @@ The requirements are written as user stories with Given-When-Then confirmations.
 
 ## 1.1 Purpose
 
-This SRS specifies the requirements of the Campus Complaint & Maintenance System, a web-based system that lets students, faculty members, and administrators report campus facility problems and lets maintenance staff handle them, so that every complaint is tracked from report to resolution. It is the basis for design, development, and testing.
+This SRS specifies the requirements of FixIt Campus (the Campus Complaint & Maintenance System), a web-based system that lets students, faculty members, and administrators report campus facility problems and lets maintenance staff handle them, so that every complaint is tracked from report to resolution. It is the basis for design, development, and testing.
 
 ## 1.2 Intended Audience
 
@@ -437,7 +449,7 @@ This SRS is written for the following readers:
 
 ## 1.4 Product Scope
 
-The Campus Complaint & Maintenance System is a web-based maintenance complaint management system for university campuses. It replaces in-person visits and informal reporting with one system where students, faculty members, and administrators report facility problems (broken fans, leaking taps, faulty wiring, damaged furniture), maintenance staff handle them, supervisors monitor delays, and the administration reviews complaint data to plan maintenance spending. It runs in a browser on desktop, tablet, or mobile, with no separate app to install. The system is developed as a course project within the semester schedule.
+FixIt Campus (the Campus Complaint & Maintenance System) is a web-based maintenance complaint management system for university campuses. It replaces in-person visits and informal reporting with one system where students, faculty members, and administrators report facility problems (broken fans, leaking taps, faulty wiring, damaged furniture), maintenance staff handle them, supervisors monitor delays, and the administration reviews complaint data to plan maintenance spending. It runs in a browser on desktop, tablet, or mobile, with no separate app to install. The system is developed as a course project within the semester schedule.
 
 **What the system will do**
 
@@ -477,6 +489,8 @@ The Campus Complaint & Maintenance System is a web-based maintenance complaint m
 
 - It does not let users delete notifications, and notifications do not expire.
 
+- It does not delete or anonymize the complaint history of members who have left the university.
+
 **Objectives and goals**
 
 - Remove the need to visit the maintenance office to report a problem or ask about its progress.
@@ -507,6 +521,9 @@ If a dangerous problem stays unnoticed, a person may be injured. *Addressed by:*
 
 Risk 3: Eligible users cannot register  
 Users without an IUB record or a registered email or mobile number (for example new students or contract staff) cannot use the system, so problems may go unreported. *Addressed by:* FR-01 Confirmation 4 and 7 (clear messages) and Assumptions 1 and 3 in Section 2.5.
+
+Risk 4: Former members keep access  
+People who have left the university (graduated students, and staff or faculty who resigned, retired, or whose contract ended) could still log in with an old account and see or file complaints. *Addressed by:* FR-02 Confirmation 7 and 8 (the IUB records are checked at every login) and Assumption 6 in Section 2.5.
 
 # 2 Overall Description
 
@@ -733,3 +750,5 @@ The needs below describe what each user class must be able to achieve. Each need
 4.  The university provides a standard list of buildings, floors, rooms or areas, and complaint categories, which is loaded into the system before use. Users select a location from this list. *If false: duplicate detection (FR-07) and location history (FR-14) become unreliable.*
 
 5.  Maintenance staff check the complaint list during working hours. *If false: complaints stay Open and trigger overdue alerts (FR-15).*
+
+6.  Members who leave the university (students who graduate, and staff or faculty who resign, retire, or finish a contract) are removed from, or marked inactive in, the IUB records. *If false: former members keep access (FR-02).*
