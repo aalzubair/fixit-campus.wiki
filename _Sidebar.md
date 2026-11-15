@@ -5,3 +5,4 @@
 - [[SDS]]
 - [[Coding Standards]] 
 - [[Change Log]]
+- [[Architecture]]
