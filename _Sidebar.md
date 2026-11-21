@@ -6,3 +6,6 @@
 - [[Coding Standards]] 
 - [[Change Log]]
 - [[Architecture]]
+* [Trello and Discord Evidence](Trello-and-Discord-Evidence)
+* [Git Usage](Git-Usage)
+* [Team Contributions](Team-Contributions)
