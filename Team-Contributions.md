@@ -17,9 +17,9 @@ This page describes what each team member actually did in the project. Each clai
 Early project phase (requirements, design, repository and tool setup, Wiki), and two features end to end: Feature 1 (Register + OTP, FR-01) and Feature 2 (Login, Logout, Reset password, FR-02 to FR-04).
 
 ### Contributions
-1. **Requirements (SRS):** wrote and organised the SRS in Overleaf with user stories and Given-When-Then confirmations (FR-01 to FR-21) and non-functional requirements.
-2. **Design (SDS):** UML use case diagram, use case narratives, state diagrams and DFD level 0 (PlantUML).
-3. **Team tools:** set up the Discord server and the Trello board and invited the group.
+1. **Requirements (SRS):** set up the Overleaf SRS project from the template and wrote SRS 1.1-1.3 (Purpose, Audience, Intended Use), 1.5 (Risk Definitions), 2.3-2.5 (Operating Environment, Constraints, Assumptions) and Appendix A (Glossary); co-wrote 2.1-2.2 (User Classes and User Needs) with Puja, and 3.1 (Functional Requirements) and 3.2 (Non-Functional Requirements) with Naim; reviewed and submitted the SRS.
+2. **Design (SDS):** drew the UML use case diagram (PlantUML) and DFD level 0; wrote the use case narratives UC-01 to UC-10 and, with Naim, UC-11 to UC-21; drew the state diagrams User Account and Complaint, and with Naim the Notification and OTP state diagrams.
+3. **Team tools:** set up the Discord server and the Trello board (57 cards, 530 recorded activities from 8 Oct to 20 Nov 2026), and integrated GitHub and Trello with Discord (29 Oct 2026).
 4. **Git and Wiki:** set up the GitHub repository workflow (feature branches, pull requests, peer review, merge commits) and the project Wiki.
 5. **Architecture and standards:** proposed the Layered Architecture (Presentation, Application, Storage, with MVC inside Presentation) and the coding standards (PEP 8, PEP 257, flake8, black, pylint); wrote `CLAUDE.md` with the rules for AI coding assistants.
 6. **Feature 1 (Register + OTP):** UI wireframes (Figma), AI-assisted implementation in four stages, 97 unit tests, tool checks (flake8, black, pylint), a separate AI review session, manual browser tests, and pull request #6.
@@ -34,12 +34,16 @@ Early project phase (requirements, design, repository and tool setup, Wiki), and
 - Trello cards and Discord channels (see the Trello and Discord evidence page)
 
 ---
-
 ## Jannatun Naim
-*To be written by Naim: responsibilities, assigned features, actual contributions, evidence links.*
+- SRS 1.4 (Product Scope); co-wrote 3.1 (Functional Requirements) and 3.2 (Non-Functional Requirements) with Abdullah.
+- Co-wrote use case narratives UC-11 to UC-21 and the Notification and OTP state diagrams with Abdullah.
+- UI design for Features 3 and 4 (Submit Complaint; Track, Reopen, Browse) in Figma, pull request #5.
 
 ## Puja Sur
-*To be written by Puja: responsibilities, assigned features, actual contributions, evidence links.*
+- Co-wrote SRS 2.1-2.2 (User Classes and User Needs) with Abdullah.
+- Synchronised the SRS confirmations and non-functional constraints with the staff and supervisor features (30 Oct 2026).
+- Reviewed and refined the use case narratives and state transitions UC-11 to UC-17 (4 Nov 2026).
+- UI wireframes for Features 5 and 6 (staff list, complaint actions, supervisor dashboard, assign) in Figma (10 Nov 2026).
 
 ## Asiful Islam
 *To be written by Asif: responsibilities, assigned features, actual contributions, evidence links.*
