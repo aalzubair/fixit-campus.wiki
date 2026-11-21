@@ -31,7 +31,7 @@ Early project phase (requirements, design, repository and tool setup, Wiki), and
 - [Pull request #5 (review of the UI design)](https://github.com/aalzubair/fixit-campus/pull/5)
 - AI prompts and responses: `docs/ai-prompts/`
 - Wiki pages: SRS, SDS, Architecture, Coding Standards
-- Trello cards and Discord channels (see the Trello and Discord evidence page)
+- Trello cards and Discord channels (see the [Trello and Discord evidence page])
 
 ---
 ## Jannatun Naim
