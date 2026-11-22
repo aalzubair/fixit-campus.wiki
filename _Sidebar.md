@@ -10,3 +10,4 @@
 - [Git Usage](Git-Usage)
 - [Team Contributions](Team-Contributions)
 - [Code Review](Code-Review)
+- [[Nielsen's Usability Heuristics](Nielsen-Heuristics)
