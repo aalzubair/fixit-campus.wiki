@@ -42,7 +42,7 @@ This is one diff from commit `43fa2e7`. It shows the new `_missing_otp_message` 
 ### Evidence for finding 8
 <img width="1281" height="473" alt="9-4-pylint-line-too-long" src="https://github.com/user-attachments/assets/6fa6f264-623a-4756-8419-92d4a2a67f97" />
 
-(Teammate review comments from PR #6 and the Feature 2 PR will be added here.)
+(Teammate review comments from PR #6 and the Feature 2 PR will be added here [if any])
 
 ## 3. Limits of the tools
 - **Tools disagree / not our code:** pylint flagged a line that Django generated itself (finding 8). flake8 did not, because our `.flake8` ignores long lines in `settings.py`, and black never splits text inside quotes.
