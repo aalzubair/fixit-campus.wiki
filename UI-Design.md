@@ -1,0 +1,132 @@
+# UI Design
+
+## 1. Interface analysis
+
+Based on the course lecture on user interface design (users, tasks, content, environment) and our SRS.
+
+| Aspect | Our system |
+|---|---|
+| Users | IUB students, faculty members, administrators (report problems), maintenance staff, and supervisors (handle them). Everyone signs in with an IUB ID. |
+| Tasks | Register with OTP, log in and log out, reset a password. Later: submit a complaint and follow its progress. |
+| Content | Short forms with labelled fields, hints under fields, and clear messages. Later: complaint lists. |
+| Environment | A web browser on desktop, tablet, or phone (latest two versions of Chrome, Edge, Firefox, Safari). No app to install. |
+
+## 2. Wireframes (made in Figma)
+
+We designed the screens before coding. Each flow has its normal screen and its error screens. Each team member adds their own wireframes under their own name. There is no wireframe for the home page yet, because it is only a placeholder.
+
+### 2.1 Wireframes by Abdullah Al Zubair
+
+**Register**
+
+<img width="1280" height="832" alt="01 Register" src="https://github.com/user-attachments/assets/b9bda6e4-2ac7-44c4-a542-d1c69fec3c51" />
+
+*01 Register, step 1*
+
+<img width="1280" height="832" alt="01b Register error" src="https://github.com/user-attachments/assets/9a3eaf6a-32ca-4cf1-b589-5db40105d00f" />
+
+*01b Register, ID number not found*
+
+**OTP verification**
+
+<img width="1280" height="832" alt="02 Verify OTP" src="https://github.com/user-attachments/assets/c1bb5758-a055-4d47-9ab2-8533c81729cf" />
+
+*02 Verify account, with a countdown timer*
+
+<img width="1280" height="832" alt="02b OTP error" src="https://github.com/user-attachments/assets/5a6602fe-9d54-4c01-a14b-4076068c49a7" />
+
+*02b Incorrect OTP*
+
+<img width="1280" height="832" alt="02c OTP invalid" src="https://github.com/user-attachments/assets/14e47d41-d79b-4407-bb2a-28963996dc09" />
+
+*02c Too many wrong attempts: Verify is disabled and "Request a new OTP" becomes the main button*
+
+**Login**
+
+<img width="1280" height="832" alt="03 Login" src="https://github.com/user-attachments/assets/0d9d9f1e-e798-4844-b00b-b70c2164dc71" />
+
+*03 Login*
+
+<img width="1280" height="832" alt="03b Login error" src="https://github.com/user-attachments/assets/6892d69e-3d2a-42d8-b721-5b4e2fe4adfd" />
+
+*03b Invalid ID or password*
+
+<img width="1280" height="832" alt="03c Login locked" src="https://github.com/user-attachments/assets/0aa78b10-1e7a-46ba-846a-48f396c00389" />
+
+*03c Account locked*
+
+<img width="1280" height="832" alt="03d Login session expired" src="https://github.com/user-attachments/assets/c4e7ea8b-0d63-4a7d-ba1d-936fbffc3af6" />
+
+*03d Session expired*
+
+<img width="1280" height="832" alt="03e Login inactive" src="https://github.com/user-attachments/assets/5fe04744-415a-4f6f-97a9-81f08505c764" />
+
+*03e Account no longer active*
+
+**Password reset**
+
+<img width="1280" height="832" alt="04 Reset password" src="https://github.com/user-attachments/assets/ca0afc92-2054-424d-a21f-9e8b552c42ea" />
+
+*04 Reset password, step 1*
+
+<img width="1280" height="832" alt="04b Reset OTP sent" src="https://github.com/user-attachments/assets/54b1b40e-2907-4208-974c-5a38c2679569" />
+
+*04b Message after sending the OTP*
+
+<img width="1280" height="932" alt="05 New password" src="https://github.com/user-attachments/assets/0c6101bc-8094-432d-9c9a-fcf39dc5b994" />
+
+*05 Choose a new password*
+
+<img width="1280" height="932" alt="05b New password error" src="https://github.com/user-attachments/assets/9fe59676-50bf-474d-b40c-6c646f934d40" />
+
+*05b New password too short*
+
+### 2.2 Wireframes by Jannatun Naim
+
+*(Naim: please add your wireframes here, with one line under each image saying which screen it shows.)*
+
+### 2.3 Wireframes by Puja Sur
+
+*(Puja: please add your wireframes here, with one line under each image saying which screen it shows.)*
+
+## 3. Implemented screens
+
+*Login with an error message*
+*Register, step 2: OTP verification*
+*Password reset, step 1*
+*Faculty home after login*
+*Login page on a phone (Chrome device toolbar, iPhone 12 Pro)*
+
+## 4. Design versus implementation
+
+We compared the wireframes with the running pages by eye. These are the differences.
+
+| # | Topic | Wireframe | Implemented |
+|---|---|---|---|
+| 1 | Password "Show" button | Yes (01, 03, 05) | Not yet |
+| 2 | OTP countdown ("Time left") | Yes (02, 05) | Not yet |
+| 3 | Red border on a field with an error | Yes (01b, 02b, 03b, 05b) | Not yet |
+| 4 | ID hint on the reset page | Yes (04) | Not yet |
+| 5 | After too many wrong OTPs | Verify is disabled (02c) | Verify stays enabled |
+| 6 | Page frame | Centered brand, no navbar | Top navbar with Log in and Register |
+| 7 | Link text | "Create an account", "Already registered? Log in" | "Register" in the navbar |
+| 8 | Position of the login error | Under the ID field | Between "Forgot password?" and the button |
+| 9 | "Step 1 of 2" on the reset page | Not shown | Shown, which matches step 2 |
+| 10 | Blue color | Darker blue | A brighter blue |
+
+Rows 1 to 5 are known gaps and are listed as limitations. Row 9 is a small improvement over the design.
+
+## 5. Display content checklist (from the lecture)
+
+| # | Check | Our result |
+|---|---|---|
+| 1 | Consistent location | The brand is always top-left, actions top-right. "Step X of 2" is always above the title. |
+| 2 | Partition large reports | Not applicable yet, no long lists so far. |
+| 3 | Jump to summary | Not applicable yet. |
+| 4 | Scale to the device | Checked the login page in the Chrome device toolbar (iPhone 12 Pro). The layout fits the narrow screen without sideways scrolling, and the fields and button use the full width. Other pages were not checked on a phone. |
+| 5 | Meaningful color | Errors are red text. In the wireframes the field border also turns red, but the implementation does not do this yet (finding F-6). |
+| 6 | Clear errors and warnings | "Invalid ID or password" plus a "Forgot password?" link. The message is intentionally not specific, for security. |
+
+## 6. Tools used
+
+Figma (wireframes), Google Lighthouse, WAVE, and the Chrome device toolbar. See the [Nielsen Heuristics](Nielsen-Heuristics) page for the audit results.
