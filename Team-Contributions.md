@@ -40,10 +40,20 @@ Early project phase (requirements, design, repository and tool setup, Wiki), and
 - UI design for Features 3 and 4 (Submit Complaint; Track, Reopen, Browse) in Figma, pull request #5.
 
 ## Puja Sur
-- Co-wrote SRS 2.1-2.2 (User Classes and User Needs) with Abdullah.
-- Synchronised the SRS confirmations and non-functional constraints with the staff and supervisor features (30 Oct 2026).
-- Reviewed and refined the use case narratives and state transitions UC-11 to UC-17 (4 Nov 2026).
-- UI wireframes for Features 5 and 6 (staff list, complaint actions, supervisor dashboard, assign) in Figma (10 Nov 2026).
+### Responsibilities
+Two features end to end: Feature 5 (Staff actions: FR-11 Filter complaint list, FR-12 Accept, FR-13 Mark as Resolved, FR-14 View location history, FR-20 Reject) and Feature 6 (Supervisor: FR-15 Overdue escalation, FR-16 Monitor complaints, FR-17 Assign complaint).
+
+### Contributions
+1. **Requirements (SRS):** co-wrote SRS 2.1-2.2 (User Classes and User Needs) with Abdullah.
+2. **SRS alignment:** synchronised the SRS confirmations and non-functional constraints with the staff and supervisor features (30 Oct 2026).
+3. **Use cases:** reviewed and refined the use case narratives and state transitions UC-11 to UC-17 (4 Nov 2026).
+4. **UI design:** wireframes for Features 5 and 6 (staff list, complaint actions, supervisor dashboard, assign) in Figma (10 Nov 2026).
+5. **Feature 5 and Feature 6:** implementation, tests and review (in progress; update this line when finished).
+
+### Evidence
+- [Meeting 2026-10-30 (feature split)](https://github.com/aalzubair/fixit-campus/wiki/Meeting-2026-10-30)
+- Wiki pages: [SRS](https://github.com/aalzubair/fixit-campus/wiki/SRS), [SRS Functional Requirements](https://github.com/aalzubair/fixit-campus/wiki/SRS-Functional-Requirements)
+- Pull requests for the F5/F6 wireframes and code (to be added)
 
 ## Asiful Islam
 *To be written by Asif: responsibilities, assigned features, actual contributions, evidence links.*
