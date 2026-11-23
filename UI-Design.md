@@ -91,10 +91,24 @@ We designed the screens before coding. Each flow has its normal screen and its e
 
 ## 3. Implemented screens
 
+<img width="936" height="392" alt="8-4-login-wrong-password" src="https://github.com/user-attachments/assets/cc8039d9-8d99-4941-bad6-2eecec01dbb8" />
+
 *Login with an error message*
+
+<img width="1161" height="431" alt="8-5-register-otp" src="https://github.com/user-attachments/assets/4a582701-4dce-4cec-ac57-f76d0772abf3" />
+
 *Register, step 2: OTP verification*
+
+<img width="1024" height="399" alt="8-6-password-reset" src="https://github.com/user-attachments/assets/9c9f765a-8ff4-4f3c-b233-4c31ada1defa" />
+
 *Password reset, step 1*
+
+<img width="1430" height="655" alt="8-7-home" src="https://github.com/user-attachments/assets/e5cc3c61-7458-4526-831f-49c123f57574" />
+
 *Faculty home after login*
+
+<img width="314" height="618" alt="7-2-login-mobile" src="https://github.com/user-attachments/assets/f18a5aca-c2fa-4eb0-aacc-c54f15a34f34" />
+
 *Login page on a phone (Chrome device toolbar, iPhone 12 Pro)*
 
 ## 4. Design versus implementation
