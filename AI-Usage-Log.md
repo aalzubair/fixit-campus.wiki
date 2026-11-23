@@ -6,7 +6,7 @@ This page records where the team used AI, which rules the AI had to follow, and 
 
 | Area | How AI was used |
 |---|---|
-| SRS and SDS | AI was used to polish the wording. |
+| SRS and SDS | The content was written by the team. AI was used to polish the wording. |
 | Source code | AI-assisted coding under the rules in `CLAUDE.md`. The developer reviewed and tested the code. |
 | Source code documentation | AI-assisted docstrings and the Sphinx setup (see Source Code Documentation). |
 | Architecture rules | AI-assisted `test_architecture.py`, which checks the layer rules (see Architecture). |
