@@ -302,3 +302,27 @@ class DependencyRuleTests(SimpleTestCase):
             bad = project_imports(APP_DIR / filename) & forbidden
             self.assertFalse(bad, f"{filename} must not import {sorted(bad)}")
 ```
+
+## Automatic check of the layer rules
+
+The rules are not only drawn in a diagram. `test_architecture.py` reads the
+code and fails when a rule is broken. Each module may import only the modules
+in this table (23 November 2026, `main`, features F1 and F2):
+
+| Module | May import |
+|---|---|
+| views | forms, services, constants |
+| urls | views, forms, services, constants |
+| middleware | constants |
+| forms | constants |
+| services | models, delivery, records, constants |
+| models | constants |
+| delivery | constants |
+| records | constants |
+| constants | nothing |
+| apps | nothing |
+
+Other checks: a view may not touch the database directly (`.objects`,
+`.save(`), constants cannot be changed, and every constant is used. The
+checker is itself tested with deliberately wrong sample code. Details are on
+the Unit-Testing page.
