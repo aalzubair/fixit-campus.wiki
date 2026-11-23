@@ -1,6 +1,6 @@
 # Architecture: Layered Architecture with MVC
 
-FixIt Campus is a Django 5 web application (Python 3.12, SQLite, Django templates + Bootstrap). This page explains how the code is organised and which part may talk to which.
+FixIt Campus is a Django 6.0 web application (Python 3.14, SQLite, Django templates + Bootstrap). This page explains how the code is organised and which parts may talk to which.
 
 ## Chosen pattern
 
@@ -29,7 +29,7 @@ Django uses its own names: **Template = MVC View**, **Django View = MVC Controll
 | `services.py` | Holds every business rule: registration and OTP rules, complaint status changes, who may do what, duplicate detection, overdue marking, creating notifications, reports. Receives the OTP sender and the records client as arguments or from settings. | Use `request`, session, HTML or templates. Call an outside system directly (always through `delivery.py` / `records.py`). Hard-code numbers (use `constants.py`). |
 | `models.py` | Describes tables, fields and relations. Small helpers about one row (for example `is_expired()`). | Run a use case or a business flow. Call outside systems. Import services, views or forms. |
 | `delivery.py` | Defines `OtpSender` (the interface) and its implementations: `ConsoleOtpSender` (development), `HttpOtpSender` (real service). Knows **how** to send a message. | Know about users, complaints or OTP rules (expiry, attempts). Touch the database. Decide **whether** to send. |
-| `records.py` | Defines `RecordsClient` (the interface) and its implementations. Returns a `PersonRecord` (ID, name, role, email, phone) or `None`. | Create users. Send OTPs. Decide whether registration is allowed. |
+| `records.py` | Defines `RecordsClient` (the interface) and its implementations. Returns a `UniversityMember` (ID number, role, email, mobile) or `None`. The records have no name. | Create users. Send OTPs. Decide whether registration is allowed. |
 | `constants.py` | Gives names to fixed values: roles, statuses, OTP length and validity, attempt limits. | Contain logic. Import any other project file. Hold secrets. |
 | `settings.py` (project) | Chooses the implementations: `FIXIT_OTP_SENDER`, `FIXIT_RECORDS_CLIENT`. Database and secrets (from environment variables). | Contain business rules. |
 | `management/commands/` | Command-line entry point for the overdue check (run by the operating system scheduler). Works like a view: calls one service. | Contain the overdue rule itself. |
@@ -189,52 +189,42 @@ DELIVERY .down.> MDS : sends via
 
 ```text
 fixit-campus/                      repository root
-├── manage.py
-├── requirements.txt
 ├── README.md
-├── .gitignore                     (db.sqlite3, media/, .env)
-├── fixit_campus/                  Django PROJECT: configuration only
-│   ├── __init__.py
-│   ├── settings.py                database, installed apps, FIXIT_OTP_SENDER, FIXIT_RECORDS_CLIENT
-│   ├── urls.py                    includes campus.urls
-│   ├── asgi.py
-│   └── wsgi.py
-└── campus/                        the ONE Django APP
-    ├── __init__.py
-    ├── apps.py
-    ├── constants.py               SHARED: roles, statuses, OTP limits
-    │
-    ├── urls.py                    PRESENTATION
-    ├── views.py                   PRESENTATION (Controller)
-    ├── forms.py                   PRESENTATION (Controller: input checks)
-    ├── templates/
-    │   └── campus/                PRESENTATION (View)
-    │       ├── base.html          Bootstrap layout
-    │       ├── accounts/          register, verify OTP, login, reset password
-    │       ├── complaints/        submit, my complaints, list, detail
-    │       ├── notifications/
-    │       └── reports/
-    ├── static/campus/             css, images
-    ├── management/commands/
-    │   └── mark_overdue.py        PRESENTATION entry point (calls one service)
-    │
-    ├── services.py                APPLICATION (business rules)
-    │
-    ├── models.py                  STORAGE (User, OtpCode, Complaint, Notification ...)
-    ├── migrations/                STORAGE
-    ├── delivery.py                STORAGE (OtpSender + implementations)
-    ├── records.py                 STORAGE (RecordsClient + implementations)
-    │
-    └── tests/
-        ├── fakes.py               FakeOtpSender, FakeRecordsClient
-        ├── test_services.py
-        ├── test_views.py
-        ├── test_forms.py
-        ├── test_models.py
-        └── test_architecture.py   checks the dependency rule
+├── requirements.txt
+├── .flake8, pyproject.toml        settings for flake8, black, pylint, coverage
+├── CLAUDE.md                      rules for AI coding assistants
+├── docs/                          SRS, SDS, diagrams, UI design, saved AI prompts
+└── src/
+    ├── manage.py
+    ├── fixit_campus/              Django PROJECT: configuration only
+    │   ├── settings.py            database, installed apps, FIXIT_OTP_SENDER,
+    │   │                          FIXIT_RECORDS_CLIENT, FIXIT_RECORDS_FILE
+    │   ├── urls.py                includes campus.urls
+    │   ├── asgi.py
+    │   └── wsgi.py
+    └── campus/                    the ONE Django APP
+        ├── apps.py
+        ├── constants.py           SHARED: roles, statuses, limits, messages
+        ├── urls.py                PRESENTATION
+        ├── views.py               PRESENTATION (Controller)
+        ├── forms.py               PRESENTATION (Controller: input checks)
+        ├── middleware.py          PRESENTATION (ends inactive sessions)
+        ├── templates/campus/      PRESENTATION (View): base, register, login,
+        │                          password reset, home, error pages
+        ├── services.py            APPLICATION (business rules)
+        ├── models.py              STORAGE (User, Otp)
+        ├── migrations/            STORAGE
+        ├── delivery.py            STORAGE (OtpSender + implementations)
+        ├── records.py             STORAGE (RecordsClient + implementations)
+        ├── data/iub_records.json  fake IUB records for development
+        └── tests/                 fakes.py, test_services_*, test_views_*,
+                                   test_forms.py, test_models.py,
+                                   test_records.py, test_delivery.py,
+                                   test_architecture.py
 ```
+This is the structure on 23 November 2026 (features F1 and F2). The complaint, notification, and report features will add files to the same layers, following the same rules.
 
-If `services.py` grows beyond about 300 lines, turn it into a package (`services/accounts.py`, `services/complaints.py`, `services/notifications.py`, `services/reports.py`) and keep the same rule.
+`services.py` has about 500 lines after features F1 and F2. We keep it as one file for now, because splitting it would change the code that is already reviewed and tested. When the complaint, notification, and report features are added, it should become a package (`services/accounts.py`, `services/complaints.py`, `services/notifications.py`, `services/reports.py`) with the same dependency rule.
 
 ## Dependency rule
 
@@ -244,6 +234,7 @@ If `services.py` grows beyond about 300 lines, turn it into a package (`services
 | File | May import | Must NOT import |
 |---|---|---|
 | `views.py`, `urls.py` | `forms.py`, `services.py`, `constants.py` | `models.py`, `delivery.py`, `records.py` |
+| `middleware.py` | `constants.py` | `views.py`, `forms.py`, `services.py`, `models.py`, `delivery.py`, `records.py` |
 | `forms.py` | `constants.py` | `models.py`, `delivery.py`, `records.py`, `services.py`, `views.py` |
 | `services.py` | `models.py`, `delivery.py`, `records.py`, `constants.py` | `views.py`, `forms.py` |
 | `models.py` | `constants.py` | `services.py`, `views.py`, `forms.py`, `delivery.py`, `records.py` |
