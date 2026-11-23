@@ -29,3 +29,4 @@ FixIt Campus is a web-based system where students, faculty members and administr
 ## Other pages
 - [Meeting Minutes](Meeting-Minutes)
 - [Change Log](Change-Log)
+- [AI Usage Log](AI-Usage-Log)
