@@ -92,7 +92,7 @@ We designed the screens before coding. Each flow has its normal screen and its e
 
 **07. Submit Complaint**
 
-<img width="1017" height="815" alt="07 Submit Complaint" src="https://github.com/user-attachments/assets/f8444ad1-145b-4264-a2e8-62d8f4304fa0" />
+![07 Submit Complaint](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/07%20Submit%20Complaint.png)
 
 * Submit Complaint: Complaint submission form.
 
