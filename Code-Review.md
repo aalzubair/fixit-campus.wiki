@@ -25,9 +25,9 @@ We fixed or accepted them as follows:
 | 1 | AI review | A second Verify after expiry showed "Too many wrong attempts" instead of "expired" | `services.py` | Fixed in `43fa2e7` |
 | 2 | AI review | `_check_otp` saved the OTP in some paths but not on success, easy to misuse in FR-04 | `services.py` | Fixed in `43fa2e7` (verify is now atomic) |
 | 3 | AI review | `RegistrationError` also used by password reset | `services.py` | Renamed to `ServiceError` in `43fa2e7` |
-| 4 | AI review | If email or SMS fails, the user sees a 500 page | `views.py`, `services.py` | Accepted, listed as an SDS limitation |
-| 5 | AI review | Many wrong OTPs sent at the same moment can exceed 3 guesses | `services.py` | Accepted, listed as an SDS limitation |
-| 6 | AI review | The registration OTP counts as the first of 5 requests | `services.py` | Accepted, listed as an SDS limitation |
+| 4 | AI review | If email or SMS fails, the user sees a 500 page | `views.py`, `services.py` | Accepted as a known limitation (not fixed in this project) |
+| 5 | AI review | Many wrong OTPs sent at the same moment can exceed 3 guesses | `services.py` | Accepted as a known limitation (not fixed in this project) |
+| 6 | AI review | The registration OTP counts as the first of 5 requests | `services.py` | Accepted as a known limitation (not fixed in this project) |
 | 7 | pylint | `too-many-public-methods` (26 tests in one class, limit 20) | Feature 2 tests | Fixed, class split by acceptance criterion |
 | 8 | pylint | `line-too-long` (score 9.99/10) on a 124-character line that Django generated itself | `settings.py` line 89 | Silenced with one comment in `4379ee5`, pylint 10.00/10 |
 
