@@ -171,10 +171,10 @@ We designed the screens before coding. Each flow has its normal screen and its e
 
 ### 2.3 Wireframes by Puja Sur
 
-Feature 5 (Staff actions, FR-11 to 14, FR-20) and Feature 6 (Supervisor, FR-15 to 17): 15 screens, each with a one-line explanation, plus a Nielsen heuristics review, are on the page **[UI Design F5 F6](https://github.com/aalzubair/fixit-campus/wiki/UI-Design-F5-F6)**.
+Feature 5 (Staff actions, FR-11 to 14, FR-20) and Feature 6 (Supervisor, FR-15 to 17): 18 screens, each with a one-line explanation, plus a Nielsen heuristics review, are on the page **[UI Design F5 F6](https://github.com/aalzubair/fixit-campus/wiki/UI-Design-F5-F6)**.
 
 - Figma (view only): https://www.figma.com/design/7rvyD75rzQQeqDnFvZbsOH/Campus-Complaint-UI---F5-Staff---F6-Supervisor--Puja-
-- PNG files: `docs/ui-design/F5-*.png` and `docs/ui-design/F6-*.png` (PR #9)
+- PNG files: `docs/ui-design/20 ...` to `28 ...` (PR #9)
 
 ## 3. Implemented screens
 
