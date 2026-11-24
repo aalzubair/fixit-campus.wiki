@@ -42,9 +42,18 @@ This is one diff from commit `43fa2e7`. It shows the new `_missing_otp_message` 
 ### Evidence for finding 8
 <img width="1281" height="473" alt="9-4-pylint-line-too-long" src="https://github.com/user-attachments/assets/6fa6f264-623a-4756-8419-92d4a2a67f97" />
 
-(Teammate review comments from PR #6 and the Feature 2 PR will be added here [if any])
+## 3. Teammate review
 
-## 3. Limits of the tools
+A teammate reviewed the pull request for change CR-03 (the member name in the IUB records) and approved it after two comments. Both comments were correct, and both were fixed in the same pull request.
+
+| # | Reviewer | Comment | Where | Result |
+|---|---|---|---|---|
+| 9 | Jannatun Naim | An empty or whitespace-only name in the IUB records is accepted. Could we validate that the name is not empty? | `records.py` | Fixed in `b53de2c`: `UniversityMember` rejects it with `ValueError` |
+| 10 | Jannatun Naim | How will an existing account with a `last_name` behave when its `first_name` is updated? | `services.py` | Fixed in `b53de2c`: the helper clears `last_name` and strips the name |
+
+Evidence: pull request #10 (review comments, the fix commit `b53de2c`, 9 new tests, 243 in total). The prompts for the fix are `NAME-prompt-05` to `07` in `docs/ai-prompts/`.
+
+## 4. Limits of the tools
 - **Tools disagree / not our code:** pylint flagged a line that Django generated itself (finding 8). flake8 did not, because our `.flake8` ignores long lines in `settings.py`, and black never splits text inside quotes.
 - **Limited context:** pylint could not see `.url` on a plain `HttpResponse`, so a test was rewritten to read the `Location` header.
 - **False negative:** after logout the browser Back button still showed the old page. All 219 tests and all three tools passed at that time. We found it only by testing by hand in Chrome, then fixed it and added 5 tests (224 in total).
