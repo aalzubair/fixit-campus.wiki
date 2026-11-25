@@ -1,9 +1,11 @@
 # Code Review Tools and Findings
 
+This page describes the code reviews of features F1 and F2 and the member name change CR-03 (Abdullah Al Zubair), up to 25 November 2026. Where a team member records the reviews of their own features, that section is added below.
+
 ## 1. How we review
-- **Pull request review by a teammate.** The reviewer approves, the author merges.
+- **Pull request review by a teammate.** The reviewer approves; the author merges.
 - **AI-assisted review.** A separate, read-only AI session reviewed the Feature 1 branch with the seven-point checklist from the course slides: Design, Functionality, Complexity, Tests, Naming, Comments, Documentation. Its comments are written as questions ("What does a user see if...?"), as the slides recommend. Prompts and responses are in `docs/ai-prompts/`.
-- **Static analysis on every change.** flake8 (style), black (formatting) and pylint with pylint-django (bugs, complexity). All three are clean and pylint scores 10.00/10.
+- **Static analysis on every change.** flake8 (style), black (formatting), and pylint with pylint-django (bugs, complexity). All three are clean, and pylint scores 10.00/10.
 
 | | Code review | Static analysis |
 |---|---|---|
