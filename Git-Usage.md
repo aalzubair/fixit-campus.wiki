@@ -23,6 +23,9 @@ All work is done in branches and merged into `main` through pull requests (PRs).
 | #5 | docs(ui):Add F3,F4 component & status badge. | Yeonali | Merged |
 | #6 | feat(F1): Register with OTP verification (FR-01) | aalzubair | Merged |
 | #7 | feat(F2): Login, logout and password reset (FR-02, FR-03, FR-04) | aalzubair | Merged |
+| #8 | docs(sphinx): add Sphinx source documentation setup | aalzubair | Merged |
+| #10 | feat(records): add the member name to the university records | aalzubair | Merged |
+| #11 | docs(cr-03): add the member name to the SRS, SDS and DFD | aalzubair | Merged |
 
 Note on PR #1: This pull request was merged without a review. It added our
 initial project files by upload: the SRS and SDS documents, the PlantUML
