@@ -1,5 +1,7 @@
 # Source Code Documentation
 
+This page describes the documentation of the code on `main` on 25 November 2026 (features F1 and F2, and the member name change CR-03). Where a team member has described the docstrings of their own features, that section is at the end of the page.
+
 ## 1. Standard
 
 Our team standard is that every module, class, and function in `src/campus`
@@ -28,7 +30,7 @@ The Sphinx project is in `docs/sphinx/` (pull request #8). The generated
 The page for `log_in_user` shows the description, the Parameters, the
 Returns and the Raises sections.
 
-<img width="604" height="571" alt="12-2-sphinx-log-in-user" src="https://github.com/user-attachments/assets/c8c32522-eef4-4722-84de-9034b27e8118" />
+<img width="669" height="661" alt="12-2-sphinx-log-in-user" src="https://github.com/user-attachments/assets/f8db9b1c-5cf5-4d2a-a8ae-375f04c954ff" />
 
 ## 4. Coverage
 
@@ -36,11 +38,9 @@ We measured docstring coverage with `interrogate`:
 
     interrogate -v --exclude src/campus/migrations src/campus
 
-Result on `main` on 23 November 2026: 407 of 407 modules, classes and
-functions have a docstring (100%). This figure covers the code that was on
-`main` on that date (features F1 and F2).
+Result on main on 25 November 2026: 432 of 432 modules, classes and functions have a docstring (100%). This figure covers the code that was on main on that date (features F1 and F2, and the member name change).
 
-<img width="886" height="387" alt="12-3-interrogate-100" src="https://github.com/user-attachments/assets/663239b6-9e2e-4219-a623-2412408259b7" />
+<img width="893" height="402" alt="12-3-interrogate-100" src="https://github.com/user-attachments/assets/c16724da-c8a8-4169-b613-22c1b08e1a8f" />
 
 ## 5. How to rebuild
 
@@ -56,10 +56,7 @@ assistant (Claude Code) to help write the code and its docstrings. The
 instructions we gave it are in `CLAUDE.md`, and the prompts we used are
 saved in `docs/ai-prompts/`.
 
-The team standard applies to every author. For the code that was on `main`
-on 23 November 2026 (features F1 and F2, written by Abdullah Al Zubair), the author
-skimmed the docstrings and checked the result by running the 224 tests and
-building the Sphinx pages. The docstrings were not reviewed line by line.
+The team standard applies to every author. For the code that was on main on 25 November 2026 (features F1 and F2, and the member name change, written by Abdullah Al Zubair), the author skimmed the docstrings and checked the result by running the 243 tests.
 
 ## 7. Limits
 
