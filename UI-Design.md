@@ -86,7 +86,7 @@ We designed the screens before coding. Each flow has its normal screen and its e
 
 **06. Components**
 
-![06 Components](https://github.com/aalzubair/fixit-campus/blob/feature/F3-Submit-Complaint%2CF4-Track/Reopen/Browse/docs/ui-design/06%20Components.png)
+![06 Components](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/06%20Components.png)
 
 * Components: Reusable UI components and status badges.
 
@@ -98,76 +98,75 @@ We designed the screens before coding. Each flow has its normal screen and its e
 
 **08. Validation Errors**
 
-![08 Validation Errors](https://github.com/aalzubair/fixit-campus/blob/feature/F3-Submit-Complaint%2CF4-Track/Reopen/Browse/docs/ui-design/08%20Validation%20Errors.png)
+![08 Validation Errors](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/08%20Validation%20Errors.png)
 
 * Validation Errors: Form validation error states.
 
 **09. Submission Confirmation**
 
-![09 Submission Confirmation](https://github.com/aalzubair/fixit-campus/blob/feature/F3-Submit-Complaint%2CF4-Track/Reopen/Browse/docs/ui-design/09%20Submission%20-Confirmation.png)
+![09 Submission Confirmation](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/09%20Submission%20-Confirmation.png)
 
 * Submission Confirmation: Successful complaint submission.
 
 **10. My Complaints**
 
-![10 My Complaints](https://github.com/aalzubair/fixit-campus/blob/feature/F3-Submit-Complaint%2CF4-Track/Reopen/Browse/docs/ui-design/10%20My%20Complaints.png)
+![10 My Complaints](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/10%20My%20Complaints.png)
 
 * My Complaints: List of complaints submitted by the user.
 
 **11. Following Complaints**
 
-![11 Following Complaints](https://github.com/aalzubair/fixit-campus/blob/feature/F3-Submit-Complaint%2CF4-Track/Reopen/Browse/docs/ui-design/11%20Following%20Complaints.png)
+![11 Following Complaints](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/11%20Following%20Complaints.png)
 
 * Following Complaints: List of complaints followed by the user.
 
 **12. Browse Existing Complaints**
 
-![12 Browse Existing Complaints](https://github.com/aalzubair/fixit-campus/blob/feature/F3-Submit-Complaint%2CF4-Track/Reopen/Browse/docs/ui-design/12%20Browse%20existing%20complaints.png)
+![12 Browse Existing Complaints](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/12%20Browse%20existing%20complaints.png)
 
-* Browse Existing Complaints: Browse and search existing complaints.*
+* Browse Existing Complaints: Browse and search existing complaints.
 
 **13. Existing Complaints – No Matches**
 
-![13 Existing Complaints – No Matches](https://github.com/aalzubair/fixit-campus/blob/feature/F3-Submit-Complaint%2CF4-Track/Reopen/Browse/docs/ui-design/13%20Existing%20Complaints-No%20Matches.png)
+![13 Existing Complaints – No Matches](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/13%20Existing%20Complaints-No%20Matches.png)
 
 * Existing Complaints – No Matches: Empty search results when no complaints match.
 
 **14. Resolved**
 
-![14 Resolved](https://github.com/aalzubair/fixit-campus/blob/feature/F3-Submit-Complaint%2CF4-Track/Reopen/Browse/docs/ui-design/14%20Resolved.png)
+![14 Resolved](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/14%20Resolved.png)
 
 * Resolved: Details of a resolved complaint.
 
 **15. Reopen Complaint**
 
-![15 Reopen Complaint](https://github.com/aalzubair/fixit-campus/blob/feature/F3-Submit-Complaint%2CF4-Track/Reopen/Browse/docs/ui-design/15%20Reopen%20Complaint.png)
+![15 Reopen Complaint](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/15%20Reopen%20Complaint.png)
 
 * Reopen Complaint: Reopening a previously resolved complaint.
 
 **16. Empty State**
 
-![16 Empty State](https://github.com/aalzubair/fixit-campus/blob/feature/F3-Submit-Complaint%2CF4-Track/Reopen/Browse/docs/ui-design/16%20Empty%20State.png)
+![16 Empty State](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/16%20Empty%20State.png)
 
 * Empty State: Display when no complaints are available.
 
 **17. In Progress**
 
-![17 In Progress](https://github.com/aalzubair/fixit-campus/blob/feature/F3-Submit-Complaint%2CF4-Track/Reopen/Browse/docs/ui-design/17%20In%20Progress.png)
+![17 In Progress](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/17%20In%20Progress.png)
 
 * In Progress: Details of a complaint currently being handled.
 
 **18. Expired**
 
-![18 Expired](https://github.com/aalzubair/fixit-campus/blob/feature/F3-Submit-Complaint%2CF4-Track/Reopen/Browse/docs/ui-design/18%20Expired.png)
+![18 Expired](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/18%20Expired.png)
 
 * Expired: Display of an expired complaint.
 
 **19. Reopen Complaint – Missing**
 
-![19 Reopen Complaint – Missing](https://github.com/aalzubair/fixit-campus/blob/feature/F3-Submit-Complaint%2CF4-Track/Reopen/Browse/docs/ui-design/19%20Reopen%20Complaint-Missing.png)
+![19 Reopen Complaint – Missing](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/19%20Reopen%20Complaint-Missing.png)
 
 * Reopen Complaint – Missing: Error state when required information is missing while reopening a complaint.
-
 
 ### 2.3 Wireframes by Puja Sur
 
