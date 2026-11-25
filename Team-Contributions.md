@@ -1,6 +1,6 @@
 # Individual Team Member Contributions
 
-This page describes what each team member actually did in the project. Each claim has evidence (pull request, commit, Wiki page, Trello card or Discord channel). AI assistants were used for the AI-assisted parts of the project (architecture draft, code, code review); all prompts and responses are saved in `docs/ai-prompts` in the repository.
+This page describes what each team member actually did in the project. Each claim has evidence (pull request, commit, Wiki page, Trello card, or Discord channel). AI assistants were used for the AI-assisted parts of the project (architecture draft, code, code review); all prompts and responses are saved in `docs/ai-prompts` in the repository.
 
 | Member | Main areas |
 |---|---|
@@ -23,14 +23,16 @@ Early project phase (requirements, design, repository and tool setup, Wiki), and
 4. **Git and Wiki:** set up the GitHub repository workflow (feature branches, pull requests, peer review, merge commits) and the project Wiki.
 5. **Architecture and standards:** proposed the Layered Architecture (Presentation, Application, Storage, with MVC inside Presentation) and the coding standards (PEP 8, PEP 257, flake8, black, pylint); wrote `CLAUDE.md` with the rules for AI coding assistants.
 6. **Feature 1 (Register + OTP):** UI wireframes (Figma), AI-assisted implementation in four stages, 97 unit tests, tool checks (flake8, black, pylint), a separate AI review session, manual browser tests, and pull request #6.
-7. **Feature 2 (Login, Logout, Reset password):** AI-assisted implementation, tests and review (in progress; update this line when finished).
-8. **Reviews:** reviewed Naim's UI design pull request #5 against the SRS.
+7. Feature 2: AI-assisted implementation, unit tests, manual browser tests, a fix for the back-button problem found in them, and PR #7.
+8. Reviewed Naim's UI design PR #5 against the SRS, Puja's wireframe PR #9, Naim's Feature 3 and 4 code PR #12, and Naim's UI update PR #14.
+9. Source code documentation: Sphinx pages and docstrings for the code, PR #8.
+10. Change request CR-03 (member name in the university records): code in PR #10, documents (SRS version 1.2, SDS version 1.3, DFD) in PR #11, and two fixes after the reviewer's comments.
+11. Checks on main on 25 November 2026: 243 tests, 100% coverage, and 100% docstring coverage.
 
 ### Evidence
-- [Pull request #6 (Feature 1)](https://github.com/aalzubair/fixit-campus/pull/6)
-- [Pull request #5 (review of the UI design)](https://github.com/aalzubair/fixit-campus/pull/5)
+- PR #5, #6, #7, #8, #10 and #11 (reviews: #9, #12, #14), AI prompts in docs/ai-prompts/
 - AI prompts and responses: `docs/ai-prompts/`
-- Wiki pages: SRS, SDS, Architecture, Coding Standards
+- Wiki pages (SRS, SDS, Architecture, Coding Standards, Unit Testing, Source Code Documentation, AI Usage Log)
 - Trello cards and Discord channels (see the Trello and Discord evidence page)
 
 ---
