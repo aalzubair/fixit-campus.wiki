@@ -2,21 +2,20 @@
 
 ## 1. Scope
 
-This page describes the tests on `main` on 23 November 2026. On that date,
-`main` contained features F1 (register with OTP) and F2 (login, logout, and
-password reset). Tests for other features are added when those features are
-merged.
+This page describes the tests on `main` on 25 November 2026. On that date, `main` contained features F1 (register with OTP) and F2 (login, logout, and password reset), and the member name from the IUB records (change CR-03).
+
+Sections 2 to 7 describe the whole test suite. Where a team member has described the tests of their own features, that section is at the end of the page.
 
 Tools: Django `TestCase` (unittest style) and `coverage` for coverage.
 Run from the `src/` folder: `python manage.py test`
 
-## 2. Test inventory (224 tests)
+## 2. Test inventory (243 tests)
 
 | Level (Lecture 5) | Files | Tests |
 |---|---|---|
-| Unit / module: service functions called directly, with a fake OTP sender, a fake records client, and a fixed clock | `test_services_login`, `test_services_register`, `test_services_password_reset` | 101 |
-| Unit | `test_forms`, `test_models`, `test_records`, `test_delivery` | 41 |
-| Integration: a real HTTP request goes through URL, view, service and the test database | `test_views_auth`, `test_views_register`, `test_views_password_reset` | 75 |
+| Unit / module: service functions called directly, with a fake OTP sender, a fake records client, and a fixed clock | `test_services_login`, `test_services_register`, `test_services_password_reset` | 111 |
+| Unit | `test_forms`, `test_models`, `test_records`, `test_delivery` | 49 |
+| Integration: a real HTTP request goes through URL, view, service and the test database | `test_views_auth`, `test_views_register`, `test_views_password_reset` | 76 |
 | Architecture rules (see section 4) | `test_architecture` | 7 |
 
 The service tests are not fully isolated: they use the test database and
@@ -40,19 +39,19 @@ when a layer rule is broken: a module imports a layer it may not use, a view
 touches the database directly, a constant can be changed or is never used.
 It also tests the checker itself with deliberately wrong sample code.
 
-## 5. Coverage (23 November 2026, `main`)
+## 5. Coverage (25 November 2026, `main`)
 
     coverage run --branch --source=campus --omit="*/migrations/*,*/tests/*" manage.py test
     coverage report -m
 
 | Measure | Result |
 |---|---|
-| Tests | 224, all OK |
-| Statements | 469, 0 missed |
-| Branches | 74, 0 partly covered |
+| Tests | 243, all OK |
+| Statements | 479, 0 missed |
+| Branches | 76, 0 partly covered |
 | Total coverage | 100% |
 
-<img width="502" height="350" alt="11-1-tests-and-coverage" src="https://github.com/user-attachments/assets/4c8b6227-f16e-470d-8bd7-e432b4383824" />
+<img width="1076" height="344" alt="11-1-tests-and-coverage" src="https://github.com/user-attachments/assets/e210457a-26ea-4dd7-b702-247f4b3bde3e" />
 
 ## 6. Quality evidence: a bug we found and fixed
 
@@ -92,6 +91,8 @@ https://github.com/user-attachments/assets/29464b41-816e-47b7-997e-12bd33303976
 - After the fix:
 
 https://github.com/user-attachments/assets/3ab26773-e793-41c2-abe1-7d44271e2d50
+
+The recordings were made on 22 November 2026, before change CR-03, so the navbar shows the ID number and not the name. The Back button fix did not change. After CR-03 we checked it by hand again, and the tests above still pass.
 
 ## 7. Limits
 
