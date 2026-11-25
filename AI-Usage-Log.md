@@ -1,6 +1,6 @@
 # AI Usage Log
 
-This page records where the team used AI, which rules the AI had to follow, and how its output was checked.
+This page records the AI assistance used for the code and documentation of features F1 and F2 and the member name change CR-03 (Abdullah Al Zubair), up to 25 November 2026. Where a team member records the AI assistance for their own features, that section is added below.
 
 ## 1. Where AI was used
 
@@ -39,8 +39,12 @@ All prompts and responses are saved in the repository folder `docs/ai-prompts/`.
 | F1-prompt-01 to 08 and F1-response-01 to 08 | 19 to 20 Nov 2026 | Claude Code | Feature 1 (Register with OTP): plan, four approved stages (setup, services, forms and views, tests), a lint fix, and fixes after the review |
 | F1-review-prompt-01 and F1-review-response-01 | Nov 2026 | Claude Code (read-only reviewer) | Independent review of the Feature 1 branch against the rules in `CLAUDE.md` |
 | F2-prompt-01 to 06 and F2-response-01 to 06 | Nov 2026 | Claude Code | Feature 2 (Login, Logout, Reset password): plan, approved stages, tests, and a fix for the back-button problem |
+| NAME-prompt-01 to 07 and NAME-response-01 to 07 | 24 to 25 Nov 2026 | Claude Code | Adding the member name to the university records (CR-03): plan, approved stages, tests, and two review fixes (an empty name is rejected, and last_name is cleared) |
 
 | Where the problem was found | Problem | Fix |
 |---|---|---|
 | Independent AI review of Feature 1 | 13 findings, for example, a second submit after an expired OTP showed the wrong message | Findings 1, 5, 6, 8, 13, and an ordering detail were fixed (97 tests pass). The other findings were deliberately left unchanged (see [[Code Review]]). |
 | Manual browser test of Feature 2, 22 Nov 2026 | After logging out, the browser back button showed a protected page from its cache. The server was correct. | Pages are sent with `never_cache`, and a small script reloads a page restored from the cache (5 new tests, 224 in total). |
+| Reviewer's comments on the name pull request, 25 Nov 2026 | Two edge cases: an empty member name was accepted, and an old last_name stayed on the account after login. | An empty name is rejected in UniversityMember, and last_name is cleared when the name is copied (commit b53de2c, 243 tests pass). |
+| Running the tests and coverage for the member name change (CR-03), 25 Nov 2026 | Coverage showed 99% on the first run, because the command also counted manage.py. | The documented command is used, run from src/ with --source=campus and --omit for migrations and tests. It gives 100%. |
+| Running pylint for the member name change (CR-03), 25 Nov 2026 | Pylint gave 9.99 after the new tests were added, because the test class had 21 public methods, above the limit. | The new tests were moved into a separate class. Pylint gives 10.00. |
