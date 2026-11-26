@@ -20,7 +20,7 @@ FixIt Campus is a web-based system where students, faculty members and administr
 5. [Coding Standards and Guidelines](Coding-Standards)
 6. [Source Code Documentation Tool](Source-Code-Documentation)
 7. [UI Design](UI-Design)
-8. [Nielsen's Usability Heuristics](Nielsen-Heuristics)
+8. [Nielsen's Usability Heuristics](Nielsen's-Usability-Heuristics)
 9. [Code Review Tools and Findings](Code-Review)
 10. [Evidence of Usage of Git](Git-Usage)
 11. [Unit Testing](Unit-Testing)
