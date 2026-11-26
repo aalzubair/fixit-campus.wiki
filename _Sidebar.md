@@ -12,6 +12,7 @@
   - [[F5 F6 (Puja Sur)]]
   - [[F7 F8 (Asiful Islam)]]
 - [[Nielsen's Usability Heuristics]]
+  - [[F1 F2 Nielsen (Abdullah Al Zubair)]]
 - [[Code Review]]
 - [[Git Usage]]
 - [[Unit Testing]]
