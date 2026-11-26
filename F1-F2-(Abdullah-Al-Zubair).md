@@ -1,21 +1,10 @@
-# UI Design
-
-## 1. Interface analysis
-
-Based on the course lecture on user interface design (users, tasks, content, environment) and our SRS.
-
-| Aspect | Our system |
-|---|---|
-| Users | IUB students, faculty members, administrators (report problems), maintenance staff, and supervisors (handle them). Everyone signs in with an IUB ID. |
-| Tasks | Register with OTP, log in and log out, reset a password. Later: submit a complaint and follow its progress. |
-| Content | Short forms with labelled fields, hints under fields, and clear messages. Later: complaint lists. |
-| Environment | A web browser on desktop, tablet, or phone (latest two versions of Chrome, Edge, Firefox, Safari). No app to install. |
+# UI Design F1 F2
+ 
+Wireframes, implemented screens and checks by **Abdullah Al Zubair** for Feature 1 (Register + OTP, FR-01) and Feature 2 (Login, Logout, Reset password, FR-02 to FR-04). Common rules for all pages are on [UI Design](UI-Design).
 
 ## 2. Wireframes (made in Figma)
 
-We designed the screens before coding. Each flow has its normal screen and its error screens. Each team member adds their own wireframes under their own name. There is no wireframe for the home page yet, because it is only a placeholder.
-
-### 2.1 Wireframes by Abdullah Al Zubair
+Each flow has its normal screen and its error screens.
 
 **Register**
 
@@ -81,101 +70,7 @@ We designed the screens before coding. Each flow has its normal screen and its e
 
 *05b New password too short*
 
-
-### 2.2 Wireframes by Jannatun Naim
-
-**06. Components**
-
-![06 Components](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/06%20Components.png)
-
-* Components: Reusable UI components and status badges.
-
-**07. Submit Complaint**
-
-![07 Submit Complaint](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/07%20Submit%20Complaint.png)
-
-* Submit Complaint: Complaint submission form.
-
-**08. Validation Errors**
-
-![08 Validation Errors](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/08%20Validation%20Errors.png)
-
-* Validation Errors: Form validation error states.
-
-**09. Submission Confirmation**
-
-![09 Submission Confirmation](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/09%20Submission%20-Confirmation.png)
-
-* Submission Confirmation: Successful complaint submission.
-
-**10. My Complaints**
-
-![10 My Complaints](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/10%20My%20Complaints.png)
-
-* My Complaints: List of complaints submitted by the user.
-
-**11. Following Complaints**
-
-![11 Following Complaints](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/11%20Following%20Complaints.png)
-
-* Following Complaints: List of complaints followed by the user.
-
-**12. Browse Existing Complaints**
-
-![12 Browse Existing Complaints](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/12%20Browse%20existing%20complaints.png)
-
-* Browse Existing Complaints: Browse and search existing complaints.
-
-**13. Existing Complaints – No Matches**
-
-![13 Existing Complaints – No Matches](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/13%20Existing%20Complaints-No%20Matches.png)
-
-* Existing Complaints – No Matches: Empty search results when no complaints match.
-
-**14. Resolved**
-
-![14 Resolved](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/14%20Resolved.png)
-
-* Resolved: Details of a resolved complaint.
-
-**15. Reopen Complaint**
-
-![15 Reopen Complaint](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/15%20Reopen%20Complaint.png)
-
-* Reopen Complaint: Reopening a previously resolved complaint.
-
-**16. Empty State**
-
-![16 Empty State](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/16%20Empty%20State.png)
-
-* Empty State: Display when no complaints are available.
-
-**17. In Progress**
-
-![17 In Progress](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/17%20In%20Progress.png)
-
-* In Progress: Details of a complaint currently being handled.
-
-**18. Expired**
-
-![18 Expired](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/18%20Expired.png)
-
-* Expired: Display of an expired complaint.
-
-**19. Reopen Complaint – Missing**
-
-![19 Reopen Complaint – Missing](https://github.com/aalzubair/fixit-campus/blob/ui/screens/docs/ui-design/19%20Reopen%20Complaint-Missing.png)
-
-* Reopen Complaint – Missing: Error state when required information is missing while reopening a complaint.
-
-### 2.3 Wireframes by Puja Sur
-
-Feature 5 (Staff actions, FR-11 to 14, FR-20) and Feature 6 (Supervisor, FR-15 to 17): 18 screens, each with a one-line explanation, plus a Nielsen heuristics review, are on the page **[UI Design F5 F6](https://github.com/aalzubair/fixit-campus/wiki/UI-Design-F5-F6)**.
-
-- Figma (view only): https://www.figma.com/design/7rvyD75rzQQeqDnFvZbsOH/Campus-Complaint-UI---F5-Staff---F6-Supervisor--Puja-
-- PNG files: `docs/ui-design/20 ...` to `28 ...` (PR #9)
-
-## 3. Implemented screens
+## 2. Implemented screens
 
 <img width="936" height="392" alt="8-4-login-wrong-password" src="https://github.com/user-attachments/assets/cc8039d9-8d99-4941-bad6-2eecec01dbb8" />
 
@@ -197,7 +92,7 @@ Feature 5 (Staff actions, FR-11 to 14, FR-20) and Feature 6 (Supervisor, FR-15 t
 
 *Login page on a phone (Chrome device toolbar, iPhone 12 Pro)*
 
-## 4. Design versus implementation
+## 3. Design versus implementation
 
 We compared the wireframes with the running pages by eye. These are the differences.
 
@@ -216,7 +111,7 @@ We compared the wireframes with the running pages by eye. These are the differen
 
 Rows 1 to 5 are known gaps and are listed as limitations. Row 9 is a small improvement over the design.
 
-## 5. Display content checklist (from the lecture)
+## 4. Display content checklist (from the lecture)
 
 | # | Check | Our result |
 |---|---|---|
@@ -227,6 +122,6 @@ Rows 1 to 5 are known gaps and are listed as limitations. Row 9 is a small impro
 | 5 | Meaningful color | Errors are red text. In the wireframes the field border also turns red, but the implementation does not do this yet (finding F-6). |
 | 6 | Clear errors and warnings | "Invalid ID or password" plus a "Forgot password?" link. The message is intentionally not specific, for security. |
 
-## 6. Tools used
+## 5. Tools used
 
 Figma (wireframes), Google Lighthouse, WAVE, and the Chrome device toolbar. See the [Nielsen Heuristics](Nielsen-Heuristics) page for the audit results.
