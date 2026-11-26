@@ -11,8 +11,8 @@ All work is done in branches and merged into `main` through pull requests (PRs).
 ## 2. Pull requests
 
 <img width="1013" height="453" alt="10-1-pr-closed-merged" src="https://github.com/user-attachments/assets/5e7fb300-727e-4e7e-ab4b-0eaa63335111" />
-<img width="1431" height="555" alt="10-1-pull-requests-open" src="https://github.com/user-attachments/assets/b2e13fb1-8ccc-4210-a9d7-e086139aff0b" />
 
+_Closed pull requests (as of 23 November 2026)_
 
 | # | Pull request title | Author | Status |
 |---|---|---|---|
@@ -43,7 +43,8 @@ On PR #5, the reviewer grouped the comments into A (fix before approval), B (imp
 
 <img width="851" height="265" alt="10-4-branches" src="https://github.com/user-attachments/assets/173aa2f6-18da-40a5-ae2c-2d27c66e05a3" />
 
-Branches (as of 23 November 2026)
+_Branches (as of 23 November 2026)_
+
 | Branch | Owner | Status |
 |---|---|---|
 | main | team | Protected. Changes reach it only through a reviewed pull request. |
