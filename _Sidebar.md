@@ -2,17 +2,21 @@
 - [[Home]]
 - [[SRS]] | [[SRS Functional Requirements]] | [[SRS Non-Functional Requirements]]
 - [[SDS]]
-- [Trello and Discord Evidence](Trello-and-Discord-Evidence)
+- [[Trello and Discord Evidence]]
 - [[Architecture]]
 - [[Coding Standards]]
-- [Source Code Documentation](Source-Code-Documentation)
-- [UI Design](UI-Design)
-- [Nielsen's Usability Heuristics](Nielsen-Heuristics)
-- [Code Review](Code-Review)
-- [Git Usage](Git-Usage)
-- [Unit Testing](Unit-Testing)
-- [Team Contributions](Team-Contributions)
-- [AI Usage Log](AI-Usage-Log)
+- [[Source Code Documentation]]
+- [[UI Design]]
+  - [[F1 F2 (Abdullah Al Zubair)]] 
+  - [[F3 F4 (Jannatun Naim)]]
+  - [[F5 F6 (Puja Sur)]]
+  - [[F7 F8 (Asiful Islam)]]
+- [[Nielsen's Usability Heuristics]]
+- [[Code Review]]
+- [[Git Usage]]
+- [[Unit Testing]]
+- [[Team Contributions]]
+- [[AI Usage Log]]
 
 **Other**
 - [[Meeting Minutes]]
