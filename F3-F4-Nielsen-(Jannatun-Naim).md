@@ -2,17 +2,28 @@
 
 Part of the UI design work in [F3 F4 (Jannatun Naim)](https://github.com/aalzubair/fixit-campus/wiki/F3-F4-%28Jannatun-Naim%29). Evaluation of the implemented pages of Feature 3 and Feature 4: Student home, Submit complaint, Existing complaints and My Complaints. Method: [Nielsen's Usability Heuristics](https://github.com/aalzubair/fixit-campus/wiki/Nielsen%27s-Usability-Heuristics).
 
-## 1. Automated audit (WAVE)
+## 1. Automated audit (Lighthouse and WAVE)
 
-| Page | WAVE errors | WAVE contrast errors | WAVE alerts | AIM score |
-| --- | --- | --- | --- | --- |
-| Submit complaint | 0 | 2 | 1 | 9.1 / 10 |
-| Existing complaints | 1 | 2 | 1 | 7.9 / 10 |
-| My Complaints | 1 | 3 | 1 | 7.3 / 10 |
+| Page | Lighthouse Accessibility | Lighthouse Best Practices | WAVE errors | WAVE contrast errors | WAVE alerts | AIM score |
+| --- | --- | --- | --- | --- | --- | --- |
+| Submit complaint | 93 | 96 | 0 | 2 | 1 | 9.1 / 10 |
+| Existing complaints | 93 | 96 | 1 | 2 | 1 | 7.9 / 10 |
+| My Complaints | 93 | 96 | 1 | 3 | 1 | 7.3 / 10 |
 
-![8-9-wave-submit-complaint](IMAGE-LINK) ![8-10-wave-existing-complaints](IMAGE-LINK) ![8-11-wave-my-complaints](IMAGE-LINK)
+<img width="1880" height="974" alt="image" src="https://github.com/user-attachments/assets/2babe18b-ea6f-4efa-8d0d-9a2f6a6b1fb7" /> 
 
-The one error on Existing complaints and My Complaints is an empty table header. The alert on every page is a missing first-level heading. The contrast errors are on grey helper text. The Submit complaint page scored best because it has no table.
+<img width="1889" height="903" alt="image" src="https://github.com/user-attachments/assets/e8b636b0-0695-4fda-88ec-a02b2b1b84fc" />
+
+<img width="1890" height="957" alt="image" src="https://github.com/user-attachments/assets/c0b37761-fac2-49f4-92d3-b1dbdd26efa5" /> 
+
+<img width="1875" height="960" alt="image" src="https://github.com/user-attachments/assets/b7b7e08e-252b-4909-b4bd-bd6e42c319c1" />
+<img width="1865" height="886" alt="image" src="https://github.com/user-attachments/assets/e15d85c7-6027-487f-b71a-47803ff8492f" />
+
+
+<img width="1878" height="953" alt="image" src="https://github.com/user-attachments/assets/636acbc8-55c1-4de7-bf9a-97662c2cc281" /> 
+<img width="1910" height="965" alt="image" src="https://github.com/user-attachments/assets/1e3676d9-0b7a-453c-a2c9-0751659a9d43" />
+
+The one WAVE error on Existing complaints and My Complaints is an empty table header. The alert on every page is a missing first-level heading. The contrast errors are on grey helper text. The Submit complaint page scored best on WAVE because it has no table. The tools check different rules, so one tool alone is not enough. This is why we also did the manual review.
 
 ## 2. Manual evaluation (10 heuristics)
 
@@ -51,5 +62,5 @@ The Existing complaints page shows only category, location, status and date. Rep
 
 - Done by a team member, not by real users, so it can miss problems that real users would find.
 - Only these pages were evaluated: Student home, Submit complaint (with validation errors), Existing complaints (with and without results) and My Complaints. The "Following" tab and the Confirmation, Resolved, Reopen, Empty state, In Progress and Expired screens were not evaluated.
-- WAVE was run on Submit complaint, Existing complaints and My Complaints, not on Student home. Lighthouse was not run.
+- Lighthouse and WAVE were run on Submit complaint, Existing complaints and My Complaints, not on Student home.
 - All findings are Low or Medium severity and were not fixed.
