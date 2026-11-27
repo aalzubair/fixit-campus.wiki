@@ -53,7 +53,24 @@ It also tests the checker itself with deliberately wrong sample code.
 
 <img width="1076" height="344" alt="11-1-tests-and-coverage" src="https://github.com/user-attachments/assets/e210457a-26ea-4dd7-b702-247f4b3bde3e" />
 
-## 6. Limits
+## 6. Black box and white box testing
+
+| | Black box testing | White box testing |
+|---|---|---|
+| Looks at | Inputs and outputs only, from the requirements | The code: which statements and branches run |
+| Techniques | Equivalence partitioning, boundary value analysis, preconditions and postconditions | Control flow graph, cyclomatic complexity V(G), basis path, statement and branch coverage |
+
+| Technique | Did we use it? | Evidence |
+|---|---|---|
+| Equivalence partitioning | Yes | [[F1 F2 Unit Testing (Abdullah Al Zubair)]], section on equivalence classes |
+| Boundary value analysis | Yes, for the main limits (password length, OTP time and attempts, lock, request limit, idle session) | Same page |
+| Preconditions and postconditions | Partly: each test sets a starting state and checks the result, but we did not write them in a table | Test cases TC-01 to TC-07 |
+| Statement and branch coverage | Yes, 100% (see section 5) | Coverage report |
+| Control flow graph, V(G), basis path | **No.** We did not draw graphs or count paths by hand. pylint warns about functions with too many branches, and it reported no such warning | pylint 10.00/10 |
+
+The tests were written from the SRS confirmations (black box) and then checked with the coverage tool (white box).
+
+## 7. Limits
 
 - 100% coverage means every line and branch ran. It does not prove there are
   no bugs.
@@ -63,7 +80,7 @@ It also tests the checker itself with deliberately wrong sample code.
   was checked by hand (see the F1 F2 page).
 - The tests use Django's temporary test database, not the real database.
 
-## 7. Tests by team member
+## 8. Tests by team member
 
 | Owner | Page | Features |
 |---|---|---|
