@@ -40,7 +40,7 @@ The one WAVE error on Existing complaints and My Complaints is an empty table he
 | 9 | Help users recognize, diagnose, and recover from errors | A red banner, red field borders and the message "Please select a location." show what is wrong. An empty search says "No complaints match your filters." with "Clear filters" next to it. | Good |
 | 10 | Help and documentation | Short hints inside the forms, for example "Keep it short and specific. Do not include personal details." and "Resolved complaints can be reopened within 7 days of being resolved." There is no separate help page. | Minor issue |
 
-![8-4-submit-complaint-errors](IMAGE-LINK) ![8-5-existing-complaints](IMAGE-LINK) ![8-7-my-complaints](IMAGE-LINK) ![8-8-my-complaints-mobile](IMAGE-LINK)
+
 
 ## 3. Findings
 
