@@ -45,14 +45,14 @@ The one WAVE error on Existing complaints and My Complaints is an empty table he
 ## 3. Findings
 
 | ID | Finding | Tool | Heuristic | Severity | Status |
-| --- | --- | --- | --- | --- | --- |
-| F-1 | The last column of the Existing complaints and My Complaints tables (the "View" button and the "Your complaint" badge) has an empty table header | WAVE | Consistency and standards | Medium | Not fixed |
-| F-2 | Very low contrast on grey helper text: the page subtitles, "Showing 1 complaint", the note about reopening, the "Following (0)" tab and the text in the "Already reported?" panel | WAVE | Aesthetic and minimalist design | Medium | Not fixed |
-| F-3 | The pages have no `<h1>`; the page title is an `<h2>` | WAVE | Consistency and standards | Low | Not fixed |
-| F-4 | Student Home has no Submit Complaint, Existing Complaints and My Complaints links in the navbar, unlike the other pages | Manual | Consistency and standards | Low | Not fixed |
-| F-5 | After a validation error, Floor and Room show values while Building is empty | Manual | Error prevention | Low | Not fixed |
-| F-6 | On a phone, the My Complaints table columns are narrow, so the complaint ID and the headings wrap onto several lines, and the "Submit a complaint" button wraps onto two lines | Manual | Aesthetic and minimalist design | Low | Not fixed |
-| F-7 | On a phone, the navbar stacks into three rows and pushes the page content down | Manual | Aesthetic and minimalist design | Low | Not fixed |
+|---|---|---|---|---|---|
+| F-1 | The last column of the Existing Complaints and My Complaints tables has an empty header. It contains the View button or the “Your complaint” badge. | WAVE | Consistency and standards | Medium | Not fixed |
+| F-2 | Grey helper text has low contrast. Affected elements include page subtitles, “Showing 1 complaint,” the reopening note, the “Following (0)” tab, and the text in the “Already reported?” panel. | WAVE | Aesthetic and minimalist design | Medium | Not fixed |
+| F-3 | The pages do not have a first-level heading (`<h1>`). The page title is marked as an `<h2>`. | WAVE | Consistency and standards | Low | Not fixed |
+| F-4 | Student Home does not provide Submit Complaint, Existing Complaints, and My Complaints links in the navbar, unlike the other pages. | Manual | Consistency and standards | Low | Not fixed |
+| F-5 | After a validation error, Floor and Room may display selected values while Building is empty. | Manual | Error prevention | Low | Not fixed |
+| F-6 | On mobile, the My Complaints table columns are narrow. Complaint IDs and headings wrap across multiple lines, and the Submit a Complaint button wraps onto two lines. | Manual | Aesthetic and minimalist design | Low | Not fixed |
+| F-7 | On mobile, the navbar stacks into three rows and pushes the page content downward. | Manual | Aesthetic and minimalist design | Low | Not fixed |
 
 ## 4. Design decision (not a defect)
 
