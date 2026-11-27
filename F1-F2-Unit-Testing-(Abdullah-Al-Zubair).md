@@ -87,8 +87,7 @@ BVA: 7 (min-1) and 8 (min) are tested. 9 (min+1) is not tested separately. There
 | Invalid | Wrong OTP, attempt 1 | Rejected, the user may try again | `test_wrong_otp_is_rejected_and_user_may_retry` |
 | Invalid | Wrong OTP, attempt 2 | Rejected, the OTP stays valid | `test_second_wrong_otp_keeps_otp_valid` |
 | Invalid | Wrong OTP, attempt 3 | The OTP becomes invalid, a new OTP is needed | `test_third_wrong_otp_invalidates_otp`, `test_correct_otp_after_invalidation_is_rejected` |
-| Valid | Correct OTP on attempt 3 (after two wrong ones) | Accepted | CHECK: test to add |
-| Invalid | Correct OTP after 5 minutes | Rejected as expired | `test_otp_is_rejected_at_five_minutes_one_second` |
+| Valid | Correct OTP on attempt 3 (after two wrong ones) | Accepted | No test (known limitation, see [[Risks and Limitations]]) || Invalid | Correct OTP after 5 minutes | Rejected as expired | `test_otp_is_rejected_at_five_minutes_one_second` |
 | Invalid | An older OTP after a new one was requested | Rejected | `test_old_code_is_rejected_after_new_otp` |
 
 The third attempt is the tricky class: it can be valid (correct code) or invalid (wrong code), so attempts 1 and 2 form one class and attempt 3 forms two.
