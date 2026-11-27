@@ -27,6 +27,7 @@ Each member's limitations are in a separate section, with evidence on that membe
 | L-12 | IUB records come from a JSON file, not from the real university system (`JsonRecordsClient`) | FR-01 | `settings.py`, line 135 |
 | L-13 | The OTP page has no countdown, the reset page has no ID hint, error fields keep a normal border, and Verify stays enabled after too many wrong OTPs | FR-01, FR-02, FR-04 | [[F1 F2 (Abdullah Al Zubair)]] (design versus implementation), [[F1 F2 Nielsen (Abdullah Al Zubair)]] (F-4 to F-6) |
 | L-14 | No favicon, no `<h1>` on the login page, and a redundant link (all Low, not fixed) | FR-02 | [[F1 F2 Nielsen (Abdullah Al Zubair)]] (F-1 to F-3) |
+| L-30 | A correct OTP on the third attempt (after two wrong ones) has no test, and the password has no maximum length, so its upper boundary cannot be tested | FR-01, FR-04 | [[F1 F2 Unit Testing (Abdullah Al Zubair)]], section on equivalence classes |
 
 ## 3. F3 and F4: Jannatun Naim
 
