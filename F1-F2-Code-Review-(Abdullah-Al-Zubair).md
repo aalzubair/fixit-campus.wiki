@@ -1,21 +1,8 @@
-# Code Review Tools and Findings
+# F1 F2 Code Review (Abdullah Al Zubair)
 
-This page describes the code reviews of features F1 and F2 and the member name change CR-03 (Abdullah Al Zubair), up to 25 November 2026. Where a team member records the reviews of their own features, that section is added below.
+This page records the code reviews of features F1 and F2 and the member name change CR-03, up to 25 November 2026. The method and the tools are described on [[Code Review]].
 
-## 1. How we review
-- **Pull request review by a teammate.** The reviewer approves; the author merges.
-- **AI-assisted review.** A separate, read-only AI session reviewed the Feature 1 branch with the seven-point checklist from the course slides: Design, Functionality, Complexity, Tests, Naming, Comments, Documentation. Its comments are written as questions ("What does a user see if...?"), as the slides recommend. Prompts and responses are in `docs/ai-prompts/`.
-- **Static analysis on every change.** flake8 (style), black (formatting), and pylint with pylint-django (bugs, complexity). All three are clean, and pylint scores 10.00/10.
-
-| | Code review | Static analysis |
-|---|---|---|
-| Who | Teammate or AI reviewer | Tools |
-| Finds | Design and logic problems | Style and common bugs |
-| Our tools | GitHub pull requests | flake8, black, pylint |
-
-<img width="691" height="362" alt="9-7-tools-all-clean" src="https://github.com/user-attachments/assets/e79326e5-3e2b-493a-942a-d36b65380c73" />
-
-## 2. Findings
+## 1. Findings
 
 The AI review produced 13 findings with a checklist verdict for each of the seven areas:
 <img width="1219" height="676" alt="9-5-review-findings-file" src="https://github.com/user-attachments/assets/da7ce632-3fd7-4a87-a683-8ac07c777291" />
@@ -44,7 +31,7 @@ This is one diff from commit `43fa2e7`. It shows the new `_missing_otp_message` 
 ### Evidence for finding 8
 <img width="1281" height="473" alt="9-4-pylint-line-too-long" src="https://github.com/user-attachments/assets/6fa6f264-623a-4756-8419-92d4a2a67f97" />
 
-## 3. Teammate review
+## 2. Teammate review
 
 A teammate reviewed the pull request for change CR-03 (the member name in the IUB records) and approved it after two comments. Both comments were correct, and both were fixed in the same pull request.
 
@@ -54,8 +41,3 @@ A teammate reviewed the pull request for change CR-03 (the member name in the IU
 | 10 | Jannatun Naim | How will an existing account with a `last_name` behave when its `first_name` is updated? | `services.py` | Fixed in `b53de2c`: the helper clears `last_name` and strips the name |
 
 Evidence: pull request #10 (review comments, the fix commit `b53de2c`, 9 new tests, 243 in total). The prompts for the fix are `NAME-prompt-05` to `07` in `docs/ai-prompts/`.
-
-## 4. Limits of the tools
-- **Tools disagree / not our code:** pylint flagged a line that Django generated itself (finding 8). flake8 did not, because our `.flake8` ignores long lines in `settings.py`, and black never splits text inside quotes.
-- **Limited context:** pylint could not see `.url` on a plain `HttpResponse`, so a test was rewritten to read the `Location` header.
-- **False negative:** after logout the browser Back button still showed the old page. All 219 tests and all three tools passed at that time. We found it only by testing by hand in Chrome, then fixed it and added 5 tests (224 in total).
