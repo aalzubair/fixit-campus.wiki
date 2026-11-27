@@ -19,7 +19,7 @@ The 10 heuristics: (1) Visibility of system status, (2) Match between system and
 | Owner | Page | Features | Evaluated | Status |
 |---|---|---|---|---|
 | Abdullah Al Zubair | [[F1 F2 Nielsen (Abdullah Al Zubair)]] | F1 Register + OTP, F2 Login, Logout, Reset | Implemented pages: manual, Lighthouse, WAVE | Done (findings F-1 to F-6) |
-| Jannatun Naim | [[F3 F4 Nielsen (Jannatun Naim)]] | F3 Submit complaint, F4 Track, Reopen, Browse | To be added | Open |
+| Jannatun Naim | [[F3 F4 Nielsen (Jannatun Naim)]] | F3 Submit complaint, F4 Track, Reopen, Browse | Implemented pages: manual, Lighthouse, WAVE| Done |
 | Puja Sur | [[F5 F6 Nielsen (Puja Sur)]] | F5 Staff actions, F6 Supervisor | Figma screens: manual (Lighthouse and WAVE after coding) | Done for wireframes (findings N-1 to N-4) |
 | Asiful Islam | [[F7 F8 Nielsen (Asiful Islam)]] | F7 Reports, F8 Notifications | To be added | Open |
  
