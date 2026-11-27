@@ -24,8 +24,8 @@
   - [[F1 F2 Unit Testing (Abdullah Al Zubair)]]
 - [[Risks and Limitations]]
 - [[Team Contributions]]
-- [[AI Usage Log]]
 
 **Other**
+- [[AI Usage Log]]
 - [[Meeting Minutes]]
 - [[Change Log]]
