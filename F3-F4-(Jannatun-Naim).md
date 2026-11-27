@@ -129,4 +129,5 @@ Row 4 is a known gap and is listed as a limitation. Row 3 is a small improvement
 Figma (wireframes), WAVE,Google lighthouse and the Chrome device toolbar. See the [F3 F4 Nielsen (Jannatun Naim)](https://github.com/aalzubair/fixit-campus/wiki/F3-F4-Nielsen-%28Jannatun-Naim%29) page for the audit results.
 ## 3. Nielsen heuristics evaluation (F3 and F4)
  
-_To be added by Jannatun Naim. Use the same table as [[F5 F6 (Puja Sur)]] and the method on [[Nielsen's Usability Heuristics]]._
+[[Nielsen's Usability Heuristics]] :
+[F3 F4 Nielsen (Jannatun Naim)](https://github.com/aalzubair/fixit-campus/wiki/F3-F4-Nielsen-%28Jannatun-Naim%29) for the usability evaluation.
