@@ -1,5 +1,3 @@
-# F3 F4 Source Code Documentation (Jannatun Naim)
-
 This page documents the source code for Feature 3 (Submit Complaint) and Feature 4 (Track, Reopen, Browse) of FixIt Campus.
 
 ## 1. Quality example
