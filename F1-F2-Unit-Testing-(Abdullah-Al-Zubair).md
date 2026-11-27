@@ -66,7 +66,46 @@ Some rules depend on exact time or on what is saved in the database. A person in
 | TC-06 | FR-02 | Equivalence | A locked account, correct password | Rejected as locked | `test_locked_account_rejects_correct_password` |
 | TC-07 | FR-03 | Acceptance criterion 2 | A protected page after logout | The login page is shown | `test_protected_page_after_logout_asks_to_log_in` |
 
-## 4. How the tests were prepared
+## 4. Equivalence classes and boundary values
+
+Black box tests split the input into **equivalence classes** (inputs that behave the same, one test per class) and test the edges with **boundary value analysis (BVA)**. All tests below use the fixed clock, so a boundary can be tested on purpose.
+
+### Password length (FR-01, FR-04)
+
+| Class | Values | Expected result | Test |
+|---|---|---|---|
+| Invalid | 0 to 7 characters | "Password must be at least 8 characters." | `test_seven_character_password_is_rejected` |
+| Valid | 8 or more characters | Accepted | `test_eight_character_password_is_accepted` |
+
+BVA: 7 (min-1) and 8 (min) are tested. 9 (min+1) is not tested separately. There is **no upper boundary**: the SRS sets no maximum length, so max-1, max and max+1 cannot be tested. This is recorded on [[Risks and Limitations]].
+
+### OTP: attempt number, correctness and age (FR-01, FR-04)
+
+| Class | Situation | Expected result | Test |
+|---|---|---|---|
+| Valid | Correct OTP within 5 minutes | Accepted | `test_correct_otp_activates_account` |
+| Invalid | Wrong OTP, attempt 1 | Rejected, the user may try again | `test_wrong_otp_is_rejected_and_user_may_retry` |
+| Invalid | Wrong OTP, attempt 2 | Rejected, the OTP stays valid | `test_second_wrong_otp_keeps_otp_valid` |
+| Invalid | Wrong OTP, attempt 3 | The OTP becomes invalid, a new OTP is needed | `test_third_wrong_otp_invalidates_otp`, `test_correct_otp_after_invalidation_is_rejected` |
+| Valid | Correct OTP on attempt 3 (after two wrong ones) | Accepted | CHECK: test to add |
+| Invalid | Correct OTP after 5 minutes | Rejected as expired | `test_otp_is_rejected_at_five_minutes_one_second` |
+| Invalid | An older OTP after a new one was requested | Rejected | `test_old_code_is_rejected_after_new_otp` |
+
+The third attempt is the tricky class: it can be valid (correct code) or invalid (wrong code), so attempts 1 and 2 form one class and attempt 3 forms two.
+
+### Boundaries in time and counts
+
+| Rule | Boundary | Tests |
+|---|---|---|
+| OTP lifetime, 5 minutes (FR-01, FR-04) | 4:59 accepted, 5:00 not expired, 5:01 rejected | `test_otp_is_accepted_at_four_minutes_fifty_nine`, `test_not_expired_at_exact_expiry_time` (`test_models.py`), `test_otp_is_rejected_at_five_minutes_one_second` |
+| Wrong passwords, lock after 5 (FR-02) | 4th wrong: no lock, 5th wrong: locked | `test_fourth_wrong_password_does_not_lock`, `test_fifth_wrong_password_locks_for_fifteen_minutes` |
+| Lock time, 15 minutes (FR-02) | 14:59 locked, exactly 15:00 not locked | `test_lock_still_active_at_fourteen_fifty_nine`, `test_not_locked_at_exact_lock_end` (`test_models.py`) |
+| OTP requests, 5 in 15 minutes (FR-01, FR-04) | 5th accepted, 6th rejected; 6th at 14:59 rejected, at 15:00 accepted | `test_fifth_request_in_window_is_accepted`, `test_sixth_request_in_window_is_rejected`, `test_sixth_request_at_fourteen_fifty_nine_is_rejected`, `test_sixth_request_at_fifteen_minutes_is_accepted` |
+| Idle session, 15 minutes (FR-03) | 14:59 stays logged in, 15:00 logged out | `test_idle_fourteen_fifty_nine_stays_logged_in`, `test_idle_exactly_fifteen_minutes_logs_out` |
+
+Honest limit: we did not test all six BVA points for every input.
+
+## 5. How the tests were prepared
 
 The tests were written together with the code, with Claude Code, in stages. Each feature started with a plan that we approved. Stage 4 was the tests: one or more tests for every acceptance criterion in the SRS, plus boundaries, invalid input and exceptions. We reviewed each stage before the next one, then ran all checks and coverage. The prompts and responses are in `docs/ai-prompts` (for example `F1-prompt-05`). A teammate's review of PR #10 found two problems that the tests missed (a blank name was accepted, and an old last name stayed after login), and both were fixed.
 
