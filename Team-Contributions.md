@@ -17,14 +17,14 @@ This page describes what each team member actually did in the project. Each clai
 Early project phase (requirements, design, repository and tool setup, Wiki), and two features end to end: Feature 1 (Register + OTP, FR-01) and Feature 2 (Login, Logout, Reset password, FR-02 to FR-04).
 
 ### Contributions
-1. **Requirements (SRS):** set up the Overleaf SRS project from the template and wrote SRS 1.1-1.3 (Purpose, Audience, Intended Use), 1.5 (Risk Definitions), 2.3-2.5 (Operating Environment, Constraints, Assumptions) and Appendix A (Glossary); co-wrote 2.1-2.2 (User Classes and User Needs) with Puja, and 3.1 (Functional Requirements) and 3.2 (Non-Functional Requirements) with Naim; reviewed and submitted the SRS.
-2. **Design (SDS):** drew the UML use case diagram (PlantUML) and DFD level 0; wrote the use case narratives UC-01 to UC-10 and, with Naim, UC-11 to UC-21; drew the state diagrams User Account and Complaint, and with Naim the Notification and OTP state diagrams.
+1. **Requirements (SRS):** set up the Overleaf SRS project from the template and wrote SRS 1.1-1.3 (Purpose, Audience, Intended Use), 1.5 (Risk Definitions), 2.3-2.5 (Operating Environment, Constraints, Assumptions) and Appendix A (Glossary); co-wrote 2.1-2.2 (User Classes and User Needs) with Puja, and 3.1 (Functional Requirements) and 3.2 (Non-Functional Requirements) with Jannatun; reviewed and submitted the SRS.
+2. **Design (SDS):** drew the UML use case diagram (PlantUML) and DFD level 0; wrote the use case narratives UC-01 to UC-10 and, with Jannatun, UC-11 to UC-21; drew the state diagrams User Account and Complaint, and with Jannatun the Notification and OTP state diagrams.
 3. **Team tools:** set up the Discord server and the Trello board, and connected GitHub and Trello to Discord (Zapier and the GitHub app; see the Trello and Discord evidence page).
 4. **Git and Wiki:** set up the GitHub repository workflow (feature branches, pull requests, peer review, merge commits) and the project Wiki.
 5. **Architecture and standards:** proposed the Layered Architecture (Presentation, Application, Storage, with MVC inside Presentation) and the coding standards (PEP 8, PEP 257, flake8, black, pylint); wrote `CLAUDE.md` with the rules for AI coding assistants.
 6. **Feature 1 (Register + OTP):** UI wireframes (Figma), AI-assisted implementation in four stages, 97 unit tests, tool checks (flake8, black, pylint), a separate AI review session, manual browser tests, and pull request #6.
 7. Feature 2: Figma wireframes, AI-assisted implementation, unit tests, manual browser tests, a fix for the back-button problem found in them, and PR #7.
-8. Reviewed Naim's UI design PR #5 against the SRS, Puja's wireframe PR #9, Naim's Feature 3 and 4 code PR #12, and Naim's UI update PR #14.
+8. Reviewed Jannatun's UI design PR #5 against the SRS, Puja's wireframe PR #9, Jannatun's Feature 3 and 4 code PR #12, and Jannatun's UI update PR #14.
 9. Source code documentation: Sphinx pages and docstrings for the code, PR #8.
 10. Change request CR-03 (member name in the university records): code in PR #10, documents (SRS version 1.2, SDS version 1.3, DFD) in PR #11, and two fixes after the reviewer's comments.
 11. Checks on `main` at tag `v1.0.0` (28 November 2026): 425 tests, 100% coverage, and 100% docstring coverage.
@@ -52,7 +52,7 @@ Two features end to end: Feature 5 (Staff actions: FR-11 Filter complaint list, 
 
 ### Contributions
 1. **Requirements (SRS):** co-wrote SRS 2.1-2.2 (User Classes and User Needs) with Abdullah.
-2. **UI design:** wireframes for Features 5 and 6 (staff list, complaint actions, supervisor dashboard, assign) in Figma, based on the requirements FR-11 to FR-17 and FR-20 and the matching use cases UC-11 to UC-17, and reviewed against the SRS in pull request #9. At the 23 November meeting she agreed to share her Figma styles with Naim, so that both UI designs are consistent.
+2. **UI design:** wireframes for Features 5 and 6 (staff list, complaint actions, supervisor dashboard, assign) in Figma, based on the requirements FR-11 to FR-17 and FR-20 and the matching use cases UC-11 to UC-17, and reviewed against the SRS in pull request #9. At the 23 November meeting she agreed to share her Figma styles with Jannatun, so that both UI designs are consistent.
 3. **Feature 5 (Staff actions):** implementation and tests, merged in pull request #17 (pull request #13 was closed and replaced by #17). **Feature 6 (Supervisor):** UI screens only; it was not coded for version v1.0.0.
 
 ### Evidence
