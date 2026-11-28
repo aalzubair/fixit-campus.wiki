@@ -4,10 +4,10 @@ This page describes what each team member actually did in the project. Each clai
 
 | Member | Main areas |
 |---|---|
-| Abdullah Al Zubair | SRS, SDS, Git and team-tool setup, GitHub Wiki, architecture, coding standards, Feature 1 (Register + OTP), Feature 2 (Login, Logout, Reset password) |
-| Jannatun Naim | UI design (Figma), Features 3 and 4 |
-| Puja Sur | Features 5 and 6 |
-| Asiful Islam | Features 7 and 8 |
+| Abdullah Al Zubair | Parts of the SRS and SDS (see below), Git and team-tool setup, GitHub Wiki, architecture, coding standards, Feature 1 (Register + OTP), Feature 2 (Login, Logout, Reset password) |
+| Jannatun Naim | Parts of the SRS and SDS (see below), UI design (Figma), Features 3 and 4 |
+| Puja Sur | Part of SRS 2 (see below), Feature 5 (code), Feature 6 (UI design only) |
+| Asiful Islam | Features 7 and 8 (not in version v1.0.0) |
 
 ---
 
@@ -19,7 +19,7 @@ Early project phase (requirements, design, repository and tool setup, Wiki), and
 ### Contributions
 1. **Requirements (SRS):** set up the Overleaf SRS project from the template and wrote SRS 1.1-1.3 (Purpose, Audience, Intended Use), 1.5 (Risk Definitions), 2.3-2.5 (Operating Environment, Constraints, Assumptions) and Appendix A (Glossary); co-wrote 2.1-2.2 (User Classes and User Needs) with Puja, and 3.1 (Functional Requirements) and 3.2 (Non-Functional Requirements) with Naim; reviewed and submitted the SRS.
 2. **Design (SDS):** drew the UML use case diagram (PlantUML) and DFD level 0; wrote the use case narratives UC-01 to UC-10 and, with Naim, UC-11 to UC-21; drew the state diagrams User Account and Complaint, and with Naim the Notification and OTP state diagrams.
-3. **Team tools:** set up the Discord server and the Trello board (57 cards, 530 recorded activities from 8 Oct to 20 Nov 2026), and integrated GitHub and Trello with Discord (29 Oct 2026).
+3. **Team tools:** set up the Discord server and the Trello board, and connected GitHub and Trello to Discord (Zapier and the GitHub app; see the Trello and Discord evidence page).
 4. **Git and Wiki:** set up the GitHub repository workflow (feature branches, pull requests, peer review, merge commits) and the project Wiki.
 5. **Architecture and standards:** proposed the Layered Architecture (Presentation, Application, Storage, with MVC inside Presentation) and the coding standards (PEP 8, PEP 257, flake8, black, pylint); wrote `CLAUDE.md` with the rules for AI coding assistants.
 6. **Feature 1 (Register + OTP):** UI wireframes (Figma), AI-assisted implementation in four stages, 97 unit tests, tool checks (flake8, black, pylint), a separate AI review session, manual browser tests, and pull request #6.
@@ -50,16 +50,14 @@ Two features end to end: Feature 5 (Staff actions: FR-11 Filter complaint list, 
 
 ### Contributions
 1. **Requirements (SRS):** co-wrote SRS 2.1-2.2 (User Classes and User Needs) with Abdullah.
-2. **SRS alignment:** synchronised the SRS confirmations and non-functional constraints with the staff and supervisor features (30 Oct 2026).
-3. **Use cases:** reviewed and refined the use case narratives and state transitions UC-11 to UC-17 (4 Nov 2026).
-4. **UI design:** wireframes for Features 5 and 6 (staff list, complaint actions, supervisor dashboard, assign) in Figma (10 Nov 2026).
-5. **Feature 5 (Staff actions):** implementation and tests, merged in pull request #17 (pull request #13 was closed and replaced by #17). **Feature 6 (Supervisor):** UI screens only; it was not coded for version v1.0.0.
+2. **UI design:** wireframes for Features 5 and 6 (staff list, complaint actions, supervisor dashboard, assign) in Figma, based on the requirements FR-11 to FR-17 and FR-20 and the matching use cases UC-11 to UC-17, and reviewed against the SRS in pull request #9. At the 23 November meeting she agreed to share her Figma styles with Naim, so that both UI designs are consistent.
+3. **Feature 5 (Staff actions):** implementation and tests, merged in pull request #17 (pull request #13 was closed and replaced by #17). **Feature 6 (Supervisor):** UI screens only; it was not coded for version v1.0.0.
 
 ### Evidence
-- [Meeting 2026-10-30 (feature split)](https://github.com/aalzubair/fixit-campus/wiki/Meeting-2026-10-30)
-- Wiki pages: [SRS](https://github.com/aalzubair/fixit-campus/wiki/SRS), [SRS Functional Requirements](https://github.com/aalzubair/fixit-campus/wiki/SRS-Functional-Requirements)
+- [Meeting 2026-10-30 (feature split)](https://github.com/aalzubair/fixit-campus/wiki/Meeting-2026-10-30) and [Meeting 2026-11-23 (consistent UI designs)](https://github.com/aalzubair/fixit-campus/wiki/Meeting-2026-11-23)
+- Wiki pages: [SRS](https://github.com/aalzubair/fixit-campus/wiki/SRS), [SRS Functional Requirements](https://github.com/aalzubair/fixit-campus/wiki/SRS-Functional-Requirements), [SDS](https://github.com/aalzubair/fixit-campus/wiki/SDS)
 - Pull requests: [#9 (UI screens F5 and F6)](https://github.com/aalzubair/fixit-campus/pull/9), [#17 (F5 code)](https://github.com/aalzubair/fixit-campus/pull/17); [#13](https://github.com/aalzubair/fixit-campus/pull/13) was closed and replaced by #17
 - Wiki page: [[F5 F6 (Puja Sur)]]
 
 ## Asiful Islam
-*To be written by Asif: responsibilities, assigned features, actual contributions, evidence links.*
+Features 7 (Reports) and 8 (Notifications) were assigned to Asiful. They are not part of version v1.0.0, so no contributions are recorded here.
