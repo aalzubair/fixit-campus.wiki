@@ -2,20 +2,20 @@
 
 ## 1. Scope
 
-This page describes the tests on `main` on 25 November 2026. On that date, `main` contained features F1 (register with OTP) and F2 (login, logout, and password reset), and the member name from the IUB records (change CR-03).
+This page describes the tests on `main` at tag `v1.0.0` (28 November 2026). `main` contains features F1 to F5 (register with OTP, login, logout and password reset, submit complaint, track, reopen and browse, staff actions) and the member name from the IUB records (change CR-03).
 
-This page describes the whole test suite. Each team member describes the tests of their own features on their own page (table in section 7).
+This page describes the whole test suite. Each team member describes the tests of their own features on their own page (table in section 8).
 
 Tools: Django `TestCase` (unittest style) and `coverage` for coverage.
 Run from the `src/` folder: `python manage.py test`
 
-## 2. Test inventory (243 tests)
+## 2. Test inventory (425 tests)
 
 | Level (Lecture 5) | Files | Tests |
 |---|---|---|
-| Unit / module: service functions called directly, with a fake OTP sender, a fake records client, and a fixed clock | `test_services_login`, `test_services_register`, `test_services_password_reset` | 111 |
-| Unit | `test_forms`, `test_models`, `test_records`, `test_delivery` | 49 |
-| Integration: a real HTTP request goes through URL, view, service and the test database | `test_views_auth`, `test_views_register`, `test_views_password_reset` | 76 |
+| Unit / module: service functions called directly, with test doubles where needed (see section 3) | `test_services_login`, `test_services_register`, `test_services_password_reset`, `test_services_complaint`, `test_services_staff` | 194 |
+| Unit | `test_forms`, `test_forms_complaint`, `test_models`, `test_models_complaint`, `test_records`, `test_delivery` | 70 |
+| Integration: a real HTTP request goes through URL, view, service and the test database | `test_views_auth`, `test_views_register`, `test_views_password_reset`, `test_views_complaint`, `test_views_staff` | 154 |
 | Architecture rules (see section 4) | `test_architecture` | 7 |
 
 The service tests are not fully isolated: they use the test database and
@@ -39,19 +39,19 @@ when a layer rule is broken: a module imports a layer it may not use, a view
 touches the database directly, a constant can be changed or is never used.
 It also tests the checker itself with deliberately wrong sample code.
 
-## 5. Coverage (25 November 2026, `main`)
+## 5. Coverage (28 November 2026, `main`)
 
     coverage run --branch --source=campus --omit="*/migrations/*,*/tests/*" manage.py test
     coverage report -m
 
 | Measure | Result |
 |---|---|
-| Tests | 243, all OK |
-| Statements | 479, 0 missed |
-| Branches | 76, 0 partly covered |
+| Tests | 425, all OK |
+| Statements | 974, 0 missed |
+| Branches | 160, 0 partly covered |
 | Total coverage | 100% |
 
-<img width="1076" alt="11-1-tests-and-coverage" src="https://github.com/user-attachments/assets/e210457a-26ea-4dd7-b702-247f4b3bde3e" />
+<img width="1078" height="378" alt="Screenshot 2026-11-28 at 8 17 43 pm" src="https://github.com/user-attachments/assets/7f974ee4-1d18-41d8-a697-ebfac9c8efee" />
 
 ## 6. Black box and white box testing
 
@@ -76,7 +76,7 @@ The tests were written from the SRS confirmations (black box) and then checked w
   no bugs.
 - We have no automated browser tests. All tests use Django's test client,
   which does not run a real browser. The screens were checked by hand and
-  with Lighthouse and WAVE (see Nielsen-Heuristics), and the Back button fix
+  with Lighthouse and WAVE (see [[Nielsen's Usability Heuristics]]), and the Back button fix
   was checked by hand (see the F1 F2 page).
 - The tests use Django's temporary test database, not the real database.
 
