@@ -10,7 +10,7 @@ This page documents the automated tests of Feature 5 (Staff actions: filter, acc
 | `test_views_staff.py` | Integration: a real HTTP request goes through URL, view, service and the test database | 23 | The staff list, detail, accept, resolve and reject pages, access rules and the SRS messages |
 | `staff_base.py` | Shared setup | none | `StaffTestCase`: two maintenance staff members, a supervisor, the complainant roles (student, faculty member, administrator), helpers that make Open, In Progress and Resolved complaints, and a fixed clock |
 
-54 tests in total. 49 were added with the feature (`4d96bc8`) and 5 after the pull request review (`e433d37`, see [[F5 Code Review (Puja Sur)]]).
+54 tests in total. 49 were added with the feature (`4d96bc8`) and 5 after the pull request review (`e433d37`, see [[F5 F6 Code Review (Puja Sur)]]).
 
 ## 2. Automated testing
 
