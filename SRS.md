@@ -402,7 +402,7 @@ FR-05, FR-06 to FR-10, FR-18, FR-19, FR-21</p>
 **Project:** FixIt Campus (Campus Complaint & Maintenance System)
 **Version:** 1.1 (12 November 2026)
 **Course:** CSC545 (CSE451), Section 2, Autumn 2026
-**Source files (PDF and LaTeX):** [[docs/srs](https://github.com/aalzubair/fixit-campus/tree/main/docs/srs)](https://github.com/aalzubair/fixit-campus/tree/main/docs/srs)
+**Source files (PDF and LaTeX):** [docs/srs](https://github.com/aalzubair/fixit-campus/tree/main/docs/srs)
 **Changes to this document:** [[Change Log]]
 
 The requirements are written as user stories with Given-When-Then confirmations. This Wiki holds the full SRS in three pages:

@@ -46,9 +46,9 @@ UC-21 | Browse Existing Complaints | FR-21
 
 **Project:** FixIt Campus (Campus Complaint & Maintenance System)
 **Version:** 1.2 (November 2026)
-**Full document (PDF):** [[SDS.pdf](https://github.com/aalzubair/fixit-campus/blob/main/docs/sds/SDS.pdf)](https://github.com/aalzubair/fixit-campus/blob/main/docs/sds/SDS.pdf)
-**LaTeX source:** [[sds.tex](https://github.com/aalzubair/fixit-campus/blob/main/docs/sds/sds.tex)](https://github.com/aalzubair/fixit-campus/blob/main/docs/sds/sds.tex)
-**Diagram sources (PlantUML):** [[docs/diagrams](https://github.com/aalzubair/fixit-campus/tree/main/docs/diagrams)](https://github.com/aalzubair/fixit-campus/tree/main/docs/diagrams)
+**Full document (PDF):** [SDS.pdf](https://github.com/aalzubair/fixit-campus/blob/main/docs/sds/SDS.pdf)
+**LaTeX source:** [sds.tex](https://github.com/aalzubair/fixit-campus/blob/main/docs/sds/sds.tex)
+**Diagram sources (PlantUML):** [docs/diagrams](https://github.com/aalzubair/fixit-campus/tree/main/docs/diagrams)
 **Changes to this document:** [[Change Log]]
 
 The SDS describes how the system behaves, based on the requirements in the [[SRS]]. It has four parts: use case narratives, the use case diagram, state diagrams, and the data flow diagram.
@@ -86,20 +86,20 @@ Every login also checks the IUB records: if the ID is no longer there, the login
 The use case diagram is split into three parts.
 
 **Part 1: account and notifications**
-![[Use case diagram, part 1](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/UcAccountNotifications.png?raw=true)](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/UcAccountNotifications.png?raw=true)
+![Use case diagram, part 1](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/UcAccountNotifications.png?raw=true)
 
 **Part 2: complainants**
-![[Use case diagram, part 2](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/UcComplainant.png?raw=true)](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/UcComplainant.png?raw=true)
+![Use case diagram, part 2](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/UcComplainant.png?raw=true)
 
 **Part 3: maintenance and administration**
-![[Use case diagram, part 3](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/UcMaintenanceAdministration.png?raw=true)](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/UcMaintenanceAdministration.png?raw=true)
+![Use case diagram, part 3](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/UcMaintenanceAdministration.png?raw=true)
 
-Source of the whole diagram: [[UseCaseDiagram.puml](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/UseCaseDiagram.puml)](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/UseCaseDiagram.puml)
+Source of the whole diagram: [UseCaseDiagram.puml](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/UseCaseDiagram.puml)
 
 ## 3. State diagrams
 
 ### 3.1 Complaint
-![[Complaint state diagram](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/ComplaintStateDiagram.png?raw=true)](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/ComplaintStateDiagram.png?raw=true)
+![Complaint state diagram](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/ComplaintStateDiagram.png?raw=true)
 
 | From | To | Trigger and guard | FR |
 |---|---|---|---|
@@ -113,12 +113,12 @@ Source of the whole diagram: [[UseCaseDiagram.puml](https://github.com/aalzubair
 | Rejected | End | The complaint stays Rejected | FR-20 |
 
 ### 3.2 User account
-![[User account state diagram](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/UserAccountState.png?raw=true)](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/UserAccountState.png?raw=true)
+![User account state diagram](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/UserAccountState.png?raw=true)
 
 States: Pending Activation, Active, Locked. Five wrong passwords in a row lock the account for 15 minutes. Logging in and out changes the session, not the account state.
 
 ### 3.3 OTP
-![[OTP state diagram](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/OtpState.png?raw=true)](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/OtpState.png?raw=true)
+![OTP state diagram](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/OtpState.png?raw=true)
 
 | From | To | Trigger and guard |
 |---|---|---|
@@ -131,12 +131,12 @@ States: Pending Activation, Active, Locked. Five wrong passwords in a row lock t
 Limit: 5 OTP requests in 15 minutes. Only one OTP is valid at a time.
 
 ### 3.4 Notification
-![[Notification state diagram](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/NotificationState.png?raw=true)](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/NotificationState.png?raw=true)
+![Notification state diagram](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/NotificationState.png?raw=true)
 
 A notification is created by an event (safety hazard flag, resolved, rejected, overdue, assigned, reassigned). It moves from Unread to Read when the user opens it. Notifications cannot be deleted and do not expire.
 
 ## 4. Data flow diagram (Level 0)
-![[DFD Level 0](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/DfdLevel0.png?raw=true)](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/DfdLevel0.png?raw=true)
+![DFD Level 0](https://github.com/aalzubair/fixit-campus/blob/main/docs/diagrams/DfdLevel0.png?raw=true)
 
 The system is one process. It exchanges data with six external entities: Complainant, Maintenance Staff, Maintenance Supervisor, IUB Records, Message Delivery Service, and University Administration.
 
