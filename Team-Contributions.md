@@ -29,11 +29,13 @@ Early project phase (requirements, design, repository and tool setup, Wiki), and
 10. Change request CR-03 (member name in the university records): code in PR #10, documents (SRS version 1.2, SDS version 1.3, DFD) in PR #11, and two fixes after the reviewer's comments.
 11. Checks on `main` at tag `v1.0.0` (28 November 2026): 425 tests, 100% coverage, and 100% docstring coverage.
 12. Later pull requests: #15 (architecture test: `urls` may import only views and constants), #18 (README) and #19 (generated Sphinx HTML).
+13. **Project report:** wrote the project report, which summarises each Wiki page and links to it.
 
 ### Evidence
 - PR #6, #7, #8, #10, #11, #15, #18 and #19 (reviews: #5, #9, #12, #14), AI prompts in docs/ai-prompts/
 - AI prompts and responses: `docs/ai-prompts/`
 - Wiki pages (SRS, SDS, Architecture, Coding Standards, Unit Testing, Source Code Documentation, AI Usage Log)
+- The project report (Overleaf project and printed copy)
 - Trello cards and Discord channels (see the Trello and Discord evidence page)
 
 ---
