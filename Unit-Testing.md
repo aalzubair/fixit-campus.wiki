@@ -86,5 +86,5 @@ The tests were written from the SRS confirmations (black box) and then checked w
 |---|---|---|
 | Abdullah Al Zubair | [[F1 F2 Unit Testing (Abdullah Al Zubair)]] | F1 Register + OTP, F2 Login, Logout, Reset password |
 | Jannatun Naim | [[F3 F4 Unit Testing (Jannatun Naim)]] | F3 Submit complaint, F4 Track, Reopen, Browse |
-| Puja Sur | [[F5 F6 Unit Testing (Puja Sur)]] | F5 Staff actions, F6 Supervisor |
-| Asiful Islam | [[F7 F8 Unit Testing (Asiful Islam)]] | F7 Reports, F8 Notifications |
+| Puja Sur | No page | F5 Staff actions (its tests are in the common suite); F6 Supervisor (not coded, no tests) |
+| Asiful Islam | No page (F7 and F8 are not in version v1.0.0) | F7 Reports, F8 Notifications |
