@@ -124,4 +124,4 @@ Rows 1 to 5 are known gaps and are listed as limitations. Row 9 is a small impro
 
 ## 5. Tools used
 
-Figma (wireframes), Google Lighthouse, WAVE, and the Chrome device toolbar. See the [Nielsen Heuristics](Nielsen-Heuristics) page for the audit results.
+Figma (wireframes), Google Lighthouse, WAVE, and the Chrome device toolbar. See [[F1 F2 Nielsen (Abdullah Al Zubair)]] for the audit results.
