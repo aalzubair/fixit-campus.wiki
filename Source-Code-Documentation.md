@@ -65,5 +65,5 @@ The team standard applies to every author. How each author checked the result is
 |---|---|---|
 | Abdullah Al Zubair | [[F1 F2 Source Code Documentation (Abdullah Al Zubair)]] | F1 Register + OTP, F2 Login, Logout, Reset password |
 | Jannatun Naim | [[F3 F4 Source Code Documentation (Jannatun Naim)]] | F3 Submit complaint, F4 Track, Reopen, Browse |
-| Puja Sur | No page | F5 Staff actions (documented in the Sphinx output); F6 Supervisor (not coded, nothing to document) |
+| Puja Sur | [[F5 F6 Source Code Documentation (Puja Sur)]] | F5 Staff actions (documented in the Sphinx output); F6 Supervisor (not coded, nothing to document) |
 | Asiful Islam | No page (F7 and F8 are not in version v1.0.0) | F7 Reports, F8 Notifications |
