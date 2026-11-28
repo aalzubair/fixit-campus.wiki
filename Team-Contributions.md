@@ -4,8 +4,8 @@ This page describes what each team member actually did in the project. Each clai
 
 | Member | Main areas |
 |---|---|
-| Abdullah Al Zubair | Parts of the SRS and SDS (see below), Git and team-tool setup, GitHub Wiki, architecture, coding standards, Feature 1 (Register + OTP), Feature 2 (Login, Logout, Reset password) |
-| Jannatun Naim | Parts of the SRS and SDS (see below), UI design (Figma), Features 3 and 4 |
+| Abdullah Al Zubair | Parts of the SRS and SDS (see below), Git and team-tool setup, GitHub Wiki, architecture, coding standards, Feature 1 (Register + OTP) and Feature 2 (Login, Logout, Reset password), each with its own Figma wireframes |
+| Jannatun Naim | Parts of the SRS and SDS (see below), Features 3 and 4 with their Figma designs, shared UI components (Figma) |
 | Puja Sur | Part of SRS 2 (see below), Feature 5 (code), Feature 6 (UI design only) |
 | Asiful Islam | Features 7 and 8 (not in version v1.0.0) |
 
@@ -23,7 +23,7 @@ Early project phase (requirements, design, repository and tool setup, Wiki), and
 4. **Git and Wiki:** set up the GitHub repository workflow (feature branches, pull requests, peer review, merge commits) and the project Wiki.
 5. **Architecture and standards:** proposed the Layered Architecture (Presentation, Application, Storage, with MVC inside Presentation) and the coding standards (PEP 8, PEP 257, flake8, black, pylint); wrote `CLAUDE.md` with the rules for AI coding assistants.
 6. **Feature 1 (Register + OTP):** UI wireframes (Figma), AI-assisted implementation in four stages, 97 unit tests, tool checks (flake8, black, pylint), a separate AI review session, manual browser tests, and pull request #6.
-7. Feature 2: AI-assisted implementation, unit tests, manual browser tests, a fix for the back-button problem found in them, and PR #7.
+7. Feature 2: Figma wireframes, AI-assisted implementation, unit tests, manual browser tests, a fix for the back-button problem found in them, and PR #7.
 8. Reviewed Naim's UI design PR #5 against the SRS, Puja's wireframe PR #9, Naim's Feature 3 and 4 code PR #12, and Naim's UI update PR #14.
 9. Source code documentation: Sphinx pages and docstrings for the code, PR #8.
 10. Change request CR-03 (member name in the university records): code in PR #10, documents (SRS version 1.2, SDS version 1.3, DFD) in PR #11, and two fixes after the reviewer's comments.
@@ -40,7 +40,7 @@ Early project phase (requirements, design, repository and tool setup, Wiki), and
 ## Jannatun Naim
 - SRS 1.4 (Product Scope); co-wrote 3.1 (Functional Requirements) and 3.2 (Non-Functional Requirements) with Abdullah.
 - Co-wrote use case narratives UC-11 to UC-21 and the Notification and OTP state diagrams with Abdullah.
-- UI design for Features 3 and 4 (Submit Complaint; Track, Reopen, Browse) in Figma, pull request #5, and a UI update in pull request #14.
+- UI design for Features 3 and 4 (Submit Complaint; Track, Reopen, Browse) in Figma, and the shared components and status badges (screen 06 Components) that all pages follow, in pull request #5, and a UI update in pull request #14.
 - Features 3 and 4 code (AI-assisted): pull request #12 was closed after review (changes requested) and replaced by pull request #16, which was merged. The features added 128 tests.
 - Wiki pages for F3 and F4: Unit Testing, Source Code Documentation, Code Review and Nielsen heuristics.
 
