@@ -217,14 +217,14 @@ fixit-campus/                      repository root
         ├── delivery.py            STORAGE (OtpSender + implementations)
         ├── records.py             STORAGE (RecordsClient + implementations)
         ├── data/iub_records.json  fake IUB records for development
-        └── tests/                 fakes.py, test_services_*, test_views_*,
-                                   test_forms.py, test_models.py,
-                                   test_records.py, test_delivery.py,
-                                   test_architecture.py
+        └── tests/                 fakes.py, base classes, test_services_*,
+                                   test_views_*, test_forms*.py,
+                                   test_models*.py, test_records.py,
+                                   test_delivery.py, test_architecture.py
 ```
-This is the structure on 23 November 2026 (features F1 and F2). The complaint, notification, and report features will add files to the same layers, following the same rules.
+This is the structure on `main` at tag `v1.0.0` (28 November 2026, features F1 to F5). F6 to F8 are not in this version.
 
-`services.py` has about 500 lines after features F1 and F2. We keep it as one file for now, because splitting it would change the code that is already reviewed and tested. When the complaint, notification, and report features are added, it should become a package (`services/accounts.py`, `services/complaints.py`, `services/notifications.py`, `services/reports.py`) with the same dependency rule.
+`services.py` has 1,209 lines in version v1.0.0 (`views.py` has 821). We kept it as one file, because splitting it late would change the code that is already reviewed and tested. When the complaint, notification, and report features are added, it should become a package (`services/accounts.py`, `services/complaints.py`, `services/notifications.py`, `services/reports.py`) with the same dependency rule.
 
 ## Dependency rule
 
@@ -233,7 +233,8 @@ This is the structure on 23 November 2026 (features F1 and F2). The complaint, n
 
 | File | May import | Must NOT import |
 |---|---|---|
-| `views.py`, `urls.py` | `forms.py`, `services.py`, `constants.py` | `models.py`, `delivery.py`, `records.py` |
+| `views.py` | `forms.py`, `services.py`, `constants.py` | `models.py`, `delivery.py`, `records.py` |
+| `urls.py` | `views.py`, `constants.py` | `forms.py`, `services.py`, `models.py`, `delivery.py`, `records.py` |
 | `middleware.py` | `constants.py` | `views.py`, `forms.py`, `services.py`, `models.py`, `delivery.py`, `records.py` |
 | `forms.py` | `constants.py` | `models.py`, `delivery.py`, `records.py`, `services.py`, `views.py` |
 | `services.py` | `models.py`, `delivery.py`, `records.py`, `constants.py` | `views.py`, `forms.py` |
@@ -298,12 +299,12 @@ class DependencyRuleTests(SimpleTestCase):
 
 The rules are not only drawn in a diagram. `test_architecture.py` reads the
 code and fails when a rule is broken. Each module may import only the modules
-in this table (23 November 2026, `main`, features F1 and F2):
+in this table (28 November 2026, `main`, tag `v1.0.0`):
 
 | Module | May import |
 |---|---|
 | views | forms, services, constants |
-| urls | views, forms, services, constants |
+| urls | views, constants |
 | middleware | constants |
 | forms | constants |
 | services | models, delivery, records, constants |
