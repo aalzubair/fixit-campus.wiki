@@ -1,4 +1,4 @@
-# F5 Unit Testing (Puja Sur)
+# F5 F6 Unit Testing (Puja Sur)
 
 This page documents the automated tests of Feature 5 (Staff actions: filter, accept, resolve, location history, reject; FR-11 to FR-14 and FR-20). The whole test suite is described on [[Unit Testing]]. F6 (Supervisor) is not coded in version v1.0.0, so it has no tests (see [[Risks and Limitations]], L-08).
 
