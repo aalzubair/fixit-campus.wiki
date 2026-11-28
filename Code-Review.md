@@ -26,5 +26,5 @@ This page describes how the team reviews code. The findings of each team member 
 |---|---|---|
 | Abdullah Al Zubair | [[F1 F2 Code Review (Abdullah Al Zubair)]] | F1 Register + OTP, F2 Login, Logout, Reset password |
 | Jannatun Naim | [[F3 F4 Code Review (Jannatun Naim)]] | F3 Submit complaint, F4 Track, Reopen, Browse |
-| Puja Sur | No page | F5 Staff actions (merged in PR #17 after review); F6 Supervisor (screens only, not coded) |
+| Puja Sur | [[F5 Code Review (Puja Sur)]] | F5 Staff actions (merged in PR #17 after review); F6 Supervisor (screens only, not coded) |
 | Asiful Islam | No page (F7 and F8 are not in version v1.0.0) | F7 Reports, F8 Notifications |
