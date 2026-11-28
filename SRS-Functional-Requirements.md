@@ -4,6 +4,29 @@
 
 Functional requirements are written as user stories, each with a confirmation part.
 
+## Priority (MoSCoW)
+
+The team set these priorities after the SRS was written. The SRS itself has no priority field. A feature takes the priority of its highest-priority requirement.
+
+| Priority | Requirements |
+|---|---|
+| Must | FR-01 Register account, FR-02 Log in, FR-03 Log out, FR-06 Submit complaint, FR-09 Track complaint status, FR-11 Filter complaint list, FR-12 Accept complaint, FR-13 Mark complaint as Resolved |
+| Should | FR-04 Reset password, FR-05 View notifications, FR-07 Duplicate detection, FR-08 Flag safety hazard, FR-16 Monitor complaints, FR-17 Assign complaint, FR-18 Resolution-time report, FR-20 Reject complaint, FR-21 Browse existing complaints |
+| Could | FR-10 Reopen a Resolved complaint, FR-14 View location history, FR-15 Overdue escalation, FR-19 Complaint frequency by building |
+
+| Feature | Requirements | Owner | Priority |
+|---|---|---|---|
+| F1 Register + OTP | FR-01 | Abdullah | Must |
+| F2 Login, Logout, Reset | FR-02 to FR-04 | Abdullah | Must |
+| F3 Submit complaint | FR-06 to FR-08 | Jannatun | Must |
+| F4 Track, Reopen, Browse | FR-09, FR-10, FR-21 | Jannatun | Must |
+| F5 Staff actions | FR-11 to FR-14, FR-20 | Puja | Must |
+| F6 Supervisor | FR-15 to FR-17 | Puja | Should |
+| F7 Reports | FR-18, FR-19 | Asiful | Should |
+| F8 Notifications | FR-05 | Asiful | Should |
+
+Features F1 to F5 are part of version v1.0.0. F6 to F8 are not.
+
 ## All users
 
 ### FR-01: Register account
