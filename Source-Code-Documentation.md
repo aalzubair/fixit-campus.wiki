@@ -1,6 +1,6 @@
 # Source Code Documentation
 
-This page describes the documentation of the code on `main` on 25 November 2026 (features F1 and F2, and the member name change CR-03). Each team member describes the docstrings of their own features on their own page (table in section 7).
+This page describes the documentation of the code on `main` at tag `v1.0.0` (28 November 2026, features F1 to F5, and the member name change CR-03). Each team member describes the docstrings of their own features on their own page (table in section 7).
 
 ## 1. Standard
 
@@ -21,7 +21,7 @@ Sphinx reads the docstrings and builds HTML pages.
 | `sphinx.ext.viewcode` | adds a [source] link to each item |
 
 The Sphinx project is in `docs/sphinx/` (pull request #8). The generated
-`build/` folder is not committed because it can be rebuilt at any time.
+`build/` folder is not committed because it can be rebuilt at any time. A built copy of the HTML is kept in `docs/sphinx-html/` (pull request #19). GitHub shows HTML files as source, so download it and open `index.html` in a browser.
 
 <img width="879" alt="12-1-sphinx-index" src="https://github.com/user-attachments/assets/465a476c-414d-4d1b-b550-6ff244c0a932" />
 
@@ -31,9 +31,9 @@ We measured docstring coverage with `interrogate`:
 
     interrogate -v --exclude src/campus/migrations src/campus
 
-Result on main on 25 November 2026: 432 of 432 modules, classes and functions have a docstring (100%). This figure covers the code that was on main on that date (features F1 and F2, and the member name change).
+Result on `main` at tag `v1.0.0` (28 November 2026): 747 of 747 modules, classes and functions have a docstring (100%). The figure includes the test files.
 
-<img width="893" alt="12-3-interrogate-100" src="https://github.com/user-attachments/assets/c16724da-c8a8-4169-b613-22c1b08e1a8f" />
+<img width="1041" height="420" alt="Screenshot 2026-11-28 at 8 18 29 pm" src="https://github.com/user-attachments/assets/8a693326-b5da-46f4-9b0a-857724225e95" />
 
 ## 4. How to rebuild
 
@@ -57,7 +57,7 @@ The team standard applies to every author. How each author checked the result is
   was checked by reading the generated pages.
 - Private functions (names starting with `_`) are not shown by Sphinx by
   default.
-- Only the code written so far is documented. Code from the other features is described on the owners' pages after it is merged.
+- Only merged code is documented (F1 to F5). F6 to F8 are not in version v1.0.0.
 
 ## 7. Documentation by team member
 
