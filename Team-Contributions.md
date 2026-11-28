@@ -35,6 +35,7 @@ Early project phase (requirements, design, repository and tool setup, Wiki), and
 - PR #6, #7, #8, #10, #11, #15, #18 and #19 (reviews: #5, #9, #12, #14), AI prompts in docs/ai-prompts/
 - AI prompts and responses: `docs/ai-prompts/`
 - Wiki pages (SRS, SDS, Architecture, Coding Standards, Unit Testing, Source Code Documentation, AI Usage Log)
+- Wiki pages for F1 and F2: [[F1 F2 (Abdullah Al Zubair)]], [[F1 F2 Nielsen (Abdullah Al Zubair)]], [[F1 F2 Code Review (Abdullah Al Zubair)]], [[F1 F2 Unit Testing (Abdullah Al Zubair)]], [[F1 F2 Source Code Documentation (Abdullah Al Zubair)]]
 - The project report (Overleaf project and printed copy)
 - Trello cards and Discord channels (see the Trello and Discord evidence page)
 
@@ -44,7 +45,7 @@ Early project phase (requirements, design, repository and tool setup, Wiki), and
 - Co-wrote use case narratives UC-11 to UC-21 and the Notification and OTP state diagrams with Abdullah.
 - UI design for Features 3 and 4 (Submit Complaint; Track, Reopen, Browse) in Figma, and the shared components and status badges (screen 06 Components) that all pages follow, in pull request #5, and a UI update in pull request #14.
 - Features 3 and 4 code (AI-assisted): pull request #12 was closed after review (changes requested) and replaced by pull request #16, which was merged. The features added 128 tests.
-- Wiki pages for F3 and F4: Unit Testing, Source Code Documentation, Code Review and Nielsen heuristics.
+- Wiki pages for F3 and F4: [[F3 F4 (Jannatun Naim)]], [[F3 F4 Nielsen (Jannatun Naim)]], [[F3 F4 Code Review (Jannatun Naim)]], [[F3 F4 Unit Testing (Jannatun Naim)]], [[F3 F4 Source Code Documentation (Jannatun Naim)]]
 
 ## Puja Sur
 ### Responsibilities
