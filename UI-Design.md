@@ -22,6 +22,8 @@ Based on the course lecture on user interface design (users, tasks, content, env
 - Layout fits narrow screens (checked on the login page in the Chrome device toolbar, iPhone 12 Pro).
 - Tools: Figma (wireframes), Google Lighthouse, WAVE, Chrome device toolbar. Audit results: [[Nielsen's Usability Heuristics]].
 
+The Figma files: [F1 and F2](https://www.figma.com/design/JCBofB9BhU7Wksbh6Y7Lgx/Campus-Complaint-UI?node-id=0-1), [F3 and F4](https://www.figma.com/design/AmTLLYdzCFJN2dOX3P8ZUa/FixIt-Campus?node-id=4-2), [F5 and F6](https://www.figma.com/design/7rvyD75rzQQeqDnFvZbsOH/Campus-Complaint-UI---F5-Staff---F6-Supervisor--Puja-).
+
 ## 3. Pages by team member
  
 | Page | Owner | Features |

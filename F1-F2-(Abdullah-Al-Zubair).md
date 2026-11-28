@@ -4,6 +4,9 @@ Wireframes, implemented screens and checks by **Abdullah Al Zubair** for Feature
 
 ## 2. Wireframes (made in Figma)
 
+- **Figma:** https://www.figma.com/design/JCBofB9BhU7Wksbh6Y7Lgx/Campus-Complaint-UI?node-id=0-1
+- **PNG files in the repo:** `docs/ui-design/01` to `05b`
+
 Each flow has its normal screen and its error screens.
 
 **Register**
