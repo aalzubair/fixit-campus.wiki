@@ -1,4 +1,4 @@
-# F5 Code Review (Puja Sur)
+# F5 F6 Code Review (Puja Sur)
 
 This page records the code review of Feature 5 (Staff actions, FR-11 to FR-14 and FR-20). The method and the tools are described on [[Code Review]]. F6 (Supervisor) is not coded in version v1.0.0, so it has no code review.
 
