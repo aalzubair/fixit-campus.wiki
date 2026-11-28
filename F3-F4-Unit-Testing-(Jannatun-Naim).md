@@ -13,8 +13,9 @@ python manage.py test campus.tests
 The test suite discovered and executed 371 tests. All 371 tests passed successfully, and the Django system check reported no issues.
 
 **Test Evidence — Figure 1.** Terminal output showing all 371 automated tests passing.
-<img width="1469" height="214" alt="Screenshot 2026-11-27 170714" src="https://github.com/user-attachments/assets/4c7d9953-d14e-4882-94e3-ac365d81f083" />
 
+
+<img width="1920" height="1080" alt="Screenshot (101)" src="https://github.com/user-attachments/assets/e6dce1ba-5348-4764-a9b7-b4334648e4cb" />
 
 
 ## 2. Test coverage
@@ -32,5 +33,5 @@ python -m coverage report -m
 
 **Test Evidence — Figure 2.** Coverage report showing 100% coverage across the `campus` source files and 99% overall project coverage.
 
-<img width="695" height="783" alt="image" src="https://github.com/user-attachments/assets/04ff713b-e9a8-4f5e-89a7-c2cf187d9fa1" />
 
+<img width="695" height="783" alt="Screenshot 2026-11-27 170600" src="https://github.com/user-attachments/assets/e12dd226-f0ab-4d29-9970-1ef14b194502" />
