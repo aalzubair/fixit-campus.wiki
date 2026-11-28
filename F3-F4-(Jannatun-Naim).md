@@ -57,7 +57,7 @@ Wireframes by **Jannatun Naim** for Feature 3 (Submit complaint, FR-06 to FR-08)
  
 ![18 Expired](https://github.com/aalzubair/fixit-campus/blob/main/docs/ui-design/18%20Expired.png?raw=true)
  
-*18 Expired: Display of an expired complaint (CHECK with Naim: which rule this shows, for example FR-10 Confirmation 3, reopen after 7 days).*
+*18 Expired: Display of an expired complaint.*
  
 ![19 Reopen Complaint - Missing](https://github.com/aalzubair/fixit-campus/blob/main/docs/ui-design/19%20Reopen%20Complaint-Missing.png?raw=true)
  

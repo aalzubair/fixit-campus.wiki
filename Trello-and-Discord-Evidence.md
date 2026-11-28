@@ -8,7 +8,7 @@ We plan and track work in **Trello**, talk in **Discord**, and keep code in **Gi
 The "FixIt Campus" server has one channel per kind of work: `srs`, `uml-diagrams`, `use-case-narratives`, `dfd`, `ui-design`, `code`, `pr-review`, `sprint-planning` and `meeting-notes`. The `trello` and `git-github` channels receive automatic updates.
 
 ## 2. Team discussion
-[IMAGE 1, same screenshot]
+The screenshot in section 1 shows this discussion.
 
 On 13 to 15 November, the team agreed on the review rule: one branch per task, the reviewer approves, and the author merges and deletes the branch. Members confirmed the rule in the channel and asked about naming.
 
