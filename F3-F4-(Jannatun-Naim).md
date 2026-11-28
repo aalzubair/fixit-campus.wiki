@@ -66,37 +66,37 @@ Wireframes by **Jannatun Naim** for Feature 3 (Submit complaint, FR-06 to FR-08)
 ## 2. Implemented screens
 
 
-<img width="1365" height="968" alt="Screenshot (77)" src="https://github.com/user-attachments/assets/2bf558fa-3e48-4c25-b89d-f36a3ff5a06f" />
+<img width="1365" alt="Screenshot (77)" src="https://github.com/user-attachments/assets/2bf558fa-3e48-4c25-b89d-f36a3ff5a06f" />
 
 *Student home after login*
 
-<img width="1342" height="970" alt="Screenshot (80)" src="https://github.com/user-attachments/assets/124b6d29-35f8-4b12-ace4-47e69a8d5660" />
+<img width="1342" alt="Screenshot (80)" src="https://github.com/user-attachments/assets/124b6d29-35f8-4b12-ace4-47e69a8d5660" />
 
 *Submit a complaint, empty form*
 
 
-<img width="1342" height="975" alt="Screenshot (83)" src="https://github.com/user-attachments/assets/0d8bc797-5f0c-4ca1-ad5e-273528f35590" />
+<img width="1342" alt="Screenshot (83)" src="https://github.com/user-attachments/assets/0d8bc797-5f0c-4ca1-ad5e-273528f35590" />
 
 *Submit a complaint, with category and location chosen*
 
-<img width="1157" height="856" alt="image" src="https://github.com/user-attachments/assets/9442614e-66d1-436c-9f87-69ef13960ef6" />
+<img width="1157" alt="image" src="https://github.com/user-attachments/assets/9442614e-66d1-436c-9f87-69ef13960ef6" />
 
 *Submit a complaint with validation errors*
 
-<img width="1129" height="472" alt="image" src="https://github.com/user-attachments/assets/abf21d92-a314-406a-8fc1-a5911d3822a7" />
+<img width="1129" alt="image" src="https://github.com/user-attachments/assets/abf21d92-a314-406a-8fc1-a5911d3822a7" />
 
 
 *Existing complaints, with one result*
 
-<img width="1092" height="576" alt="image" src="https://github.com/user-attachments/assets/5fcce081-86a7-45a1-8656-18aed3cf92fc" />
+<img width="1092" alt="image" src="https://github.com/user-attachments/assets/5fcce081-86a7-45a1-8656-18aed3cf92fc" />
 
 *Existing complaints, no matches*
 
-<img width="1073" height="531" alt="image" src="https://github.com/user-attachments/assets/95dee016-1b2f-48fb-bb0d-2e646ce7b14d" />
+<img width="1073" alt="image" src="https://github.com/user-attachments/assets/95dee016-1b2f-48fb-bb0d-2e646ce7b14d" />
 
 *My Complaints, with the "My complaints" and "Following" tabs*
 
-<img width="1663" height="970" alt="Screenshot (90)" src="https://github.com/user-attachments/assets/b8713b60-294a-4073-8535-ca6a112a34bf" />
+<img width="1663" alt="Screenshot (90)" src="https://github.com/user-attachments/assets/b8713b60-294a-4073-8535-ca6a112a34bf" />
 
 *My Complaints on a phone (Chrome device toolbar, iPhone 16 Pro Max)*
 

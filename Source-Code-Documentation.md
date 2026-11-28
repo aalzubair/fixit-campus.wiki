@@ -23,7 +23,7 @@ Sphinx reads the docstrings and builds HTML pages.
 The Sphinx project is in `docs/sphinx/` (pull request #8). The generated
 `build/` folder is not committed because it can be rebuilt at any time.
 
-<img width="879" height="652" alt="12-1-sphinx-index" src="https://github.com/user-attachments/assets/465a476c-414d-4d1b-b550-6ff244c0a932" />
+<img width="879" alt="12-1-sphinx-index" src="https://github.com/user-attachments/assets/465a476c-414d-4d1b-b550-6ff244c0a932" />
 
 ## 3. Coverage
 
@@ -33,7 +33,7 @@ We measured docstring coverage with `interrogate`:
 
 Result on main on 25 November 2026: 432 of 432 modules, classes and functions have a docstring (100%). This figure covers the code that was on main on that date (features F1 and F2, and the member name change).
 
-<img width="893" height="402" alt="12-3-interrogate-100" src="https://github.com/user-attachments/assets/c16724da-c8a8-4169-b613-22c1b08e1a8f" />
+<img width="893" alt="12-3-interrogate-100" src="https://github.com/user-attachments/assets/c16724da-c8a8-4169-b613-22c1b08e1a8f" />
 
 ## 4. How to rebuild
 

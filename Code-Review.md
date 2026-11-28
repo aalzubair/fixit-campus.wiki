@@ -13,7 +13,7 @@ This page describes how the team reviews code. The findings of each team member 
 | Finds | Design and logic problems | Style and common bugs |
 | Our tools | GitHub pull requests | flake8, black, pylint |
 
-<img width="691" height="362" alt="9-7-tools-all-clean" src="https://github.com/user-attachments/assets/e79326e5-3e2b-493a-942a-d36b65380c73" />
+<img width="691" alt="9-7-tools-all-clean" src="https://github.com/user-attachments/assets/e79326e5-3e2b-493a-942a-d36b65380c73" />
 
 ## 2. Limits of the tools
 - **Tools disagree / not our code:** pylint flagged a line that Django generated itself (finding 8 on the F1 F2 page). flake8 did not, because our `.flake8` ignores long lines in `settings.py`, and black never splits text inside quotes.

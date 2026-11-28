@@ -10,18 +10,18 @@ Part of the UI design work in [F3 F4 (Jannatun Naim)](https://github.com/aalzuba
 | Existing complaints | 93 | 96 | 1 | 2 | 1 | 7.9 / 10 |
 | My Complaints | 93 | 96 | 1 | 3 | 1 | 7.3 / 10 |
 
-<img width="1880" height="974" alt="image" src="https://github.com/user-attachments/assets/2babe18b-ea6f-4efa-8d0d-9a2f6a6b1fb7" /> 
+<img width="1880" alt="image" src="https://github.com/user-attachments/assets/2babe18b-ea6f-4efa-8d0d-9a2f6a6b1fb7" /> 
 
-<img width="1889" height="903" alt="image" src="https://github.com/user-attachments/assets/e8b636b0-0695-4fda-88ec-a02b2b1b84fc" />
+<img width="1889" alt="image" src="https://github.com/user-attachments/assets/e8b636b0-0695-4fda-88ec-a02b2b1b84fc" />
 
-<img width="1890" height="957" alt="image" src="https://github.com/user-attachments/assets/c0b37761-fac2-49f4-92d3-b1dbdd26efa5" /> 
+<img width="1890" alt="image" src="https://github.com/user-attachments/assets/c0b37761-fac2-49f4-92d3-b1dbdd26efa5" /> 
 
-<img width="1875" height="960" alt="image" src="https://github.com/user-attachments/assets/b7b7e08e-252b-4909-b4bd-bd6e42c319c1" />
-<img width="1865" height="886" alt="image" src="https://github.com/user-attachments/assets/e15d85c7-6027-487f-b71a-47803ff8492f" />
+<img width="1875" alt="image" src="https://github.com/user-attachments/assets/b7b7e08e-252b-4909-b4bd-bd6e42c319c1" />
+<img width="1865" alt="image" src="https://github.com/user-attachments/assets/e15d85c7-6027-487f-b71a-47803ff8492f" />
 
 
-<img width="1878" height="953" alt="image" src="https://github.com/user-attachments/assets/636acbc8-55c1-4de7-bf9a-97662c2cc281" /> 
-<img width="1910" height="965" alt="image" src="https://github.com/user-attachments/assets/1e3676d9-0b7a-453c-a2c9-0751659a9d43" />
+<img width="1878" alt="image" src="https://github.com/user-attachments/assets/636acbc8-55c1-4de7-bf9a-97662c2cc281" /> 
+<img width="1910" alt="image" src="https://github.com/user-attachments/assets/1e3676d9-0b7a-453c-a2c9-0751659a9d43" />
 
 The one WAVE error on Existing complaints and My Complaints is an empty table header. The alert on every page is a missing first-level heading. The contrast errors are on grey helper text. The Submit complaint page scored best on WAVE because it has no table. The tools check different rules, so one tool alone is not enough. This is why we also did the manual review.
 

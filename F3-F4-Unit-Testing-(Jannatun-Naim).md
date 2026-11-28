@@ -15,7 +15,7 @@ The test suite discovered and executed 371 tests. All 371 tests passed successfu
 **Test Evidence — Figure 1.** Terminal output showing all 371 automated tests passing.
 
 
-<img width="1920" height="1080" alt="Screenshot (101)" src="https://github.com/user-attachments/assets/e6dce1ba-5348-4764-a9b7-b4334648e4cb" />
+<img width="1920" alt="Screenshot (101)" src="https://github.com/user-attachments/assets/e6dce1ba-5348-4764-a9b7-b4334648e4cb" />
 
 
 ## 2. Test coverage
@@ -34,4 +34,4 @@ python -m coverage report -m
 **Test Evidence — Figure 2.** Coverage report showing 100% coverage across the `campus` source files and 99% overall project coverage.
 
 
-<img width="695" height="783" alt="Screenshot 2026-11-27 170600" src="https://github.com/user-attachments/assets/e12dd226-f0ab-4d29-9970-1ef14b194502" />
+<img width="695" alt="Screenshot 2026-11-27 170600" src="https://github.com/user-attachments/assets/e12dd226-f0ab-4d29-9970-1ef14b194502" />

@@ -7,7 +7,7 @@ Docstrings of Feature 1 (Register + OTP), Feature 2 (Login, Logout, Reset passwo
 The page for `log_in_user` shows the description, the Parameters, the
 Returns and the Raises section.
 
-<img width="669" height="661" alt="12-2-sphinx-log-in-user" src="https://github.com/user-attachments/assets/f8db9b1c-5cf5-4d2a-a8ae-375f04c954ff" />
+<img width="669" alt="12-2-sphinx-log-in-user" src="https://github.com/user-attachments/assets/f8db9b1c-5cf5-4d2a-a8ae-375f04c954ff" />
 
 ## 2. How the docstrings were checked
 

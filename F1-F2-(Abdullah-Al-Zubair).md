@@ -8,87 +8,87 @@ Each flow has its normal screen and its error screens.
 
 **Register**
 
-<img width="1280" height="832" alt="01 Register" src="https://github.com/user-attachments/assets/b9bda6e4-2ac7-44c4-a542-d1c69fec3c51" />
+<img width="1280" alt="01 Register" src="https://github.com/user-attachments/assets/b9bda6e4-2ac7-44c4-a542-d1c69fec3c51" />
 
 *01 Register, step 1*
 
-<img width="1280" height="832" alt="01b Register error" src="https://github.com/user-attachments/assets/9a3eaf6a-32ca-4cf1-b589-5db40105d00f" />
+<img width="1280" alt="01b Register error" src="https://github.com/user-attachments/assets/9a3eaf6a-32ca-4cf1-b589-5db40105d00f" />
 
 *01b Register, ID number not found*
 
 **OTP verification**
 
-<img width="1280" height="832" alt="02 Verify OTP" src="https://github.com/user-attachments/assets/c1bb5758-a055-4d47-9ab2-8533c81729cf" />
+<img width="1280" alt="02 Verify OTP" src="https://github.com/user-attachments/assets/c1bb5758-a055-4d47-9ab2-8533c81729cf" />
 
 *02 Verify account, with a countdown timer*
 
-<img width="1280" height="832" alt="02b OTP error" src="https://github.com/user-attachments/assets/5a6602fe-9d54-4c01-a14b-4076068c49a7" />
+<img width="1280" alt="02b OTP error" src="https://github.com/user-attachments/assets/5a6602fe-9d54-4c01-a14b-4076068c49a7" />
 
 *02b Incorrect OTP*
 
-<img width="1280" height="832" alt="02c OTP invalid" src="https://github.com/user-attachments/assets/14e47d41-d79b-4407-bb2a-28963996dc09" />
+<img width="1280" alt="02c OTP invalid" src="https://github.com/user-attachments/assets/14e47d41-d79b-4407-bb2a-28963996dc09" />
 
 *02c Too many wrong attempts: Verify is disabled and "Request a new OTP" becomes the main button*
 
 **Login**
 
-<img width="1280" height="832" alt="03 Login" src="https://github.com/user-attachments/assets/0d9d9f1e-e798-4844-b00b-b70c2164dc71" />
+<img width="1280" alt="03 Login" src="https://github.com/user-attachments/assets/0d9d9f1e-e798-4844-b00b-b70c2164dc71" />
 
 *03 Login*
 
-<img width="1280" height="832" alt="03b Login error" src="https://github.com/user-attachments/assets/6892d69e-3d2a-42d8-b721-5b4e2fe4adfd" />
+<img width="1280" alt="03b Login error" src="https://github.com/user-attachments/assets/6892d69e-3d2a-42d8-b721-5b4e2fe4adfd" />
 
 *03b Invalid ID or password*
 
-<img width="1280" height="832" alt="03c Login locked" src="https://github.com/user-attachments/assets/0aa78b10-1e7a-46ba-846a-48f396c00389" />
+<img width="1280" alt="03c Login locked" src="https://github.com/user-attachments/assets/0aa78b10-1e7a-46ba-846a-48f396c00389" />
 
 *03c Account locked*
 
-<img width="1280" height="832" alt="03d Login session expired" src="https://github.com/user-attachments/assets/c4e7ea8b-0d63-4a7d-ba1d-936fbffc3af6" />
+<img width="1280" alt="03d Login session expired" src="https://github.com/user-attachments/assets/c4e7ea8b-0d63-4a7d-ba1d-936fbffc3af6" />
 
 *03d Session expired*
 
-<img width="1280" height="832" alt="03e Login inactive" src="https://github.com/user-attachments/assets/5fe04744-415a-4f6f-97a9-81f08505c764" />
+<img width="1280" alt="03e Login inactive" src="https://github.com/user-attachments/assets/5fe04744-415a-4f6f-97a9-81f08505c764" />
 
 *03e Account no longer active*
 
 **Password reset**
 
-<img width="1280" height="832" alt="04 Reset password" src="https://github.com/user-attachments/assets/ca0afc92-2054-424d-a21f-9e8b552c42ea" />
+<img width="1280" alt="04 Reset password" src="https://github.com/user-attachments/assets/ca0afc92-2054-424d-a21f-9e8b552c42ea" />
 
 *04 Reset password, step 1*
 
-<img width="1280" height="832" alt="04b Reset OTP sent" src="https://github.com/user-attachments/assets/54b1b40e-2907-4208-974c-5a38c2679569" />
+<img width="1280" alt="04b Reset OTP sent" src="https://github.com/user-attachments/assets/54b1b40e-2907-4208-974c-5a38c2679569" />
 
 *04b Message after sending the OTP*
 
-<img width="1280" height="932" alt="05 New password" src="https://github.com/user-attachments/assets/0c6101bc-8094-432d-9c9a-fcf39dc5b994" />
+<img width="1280" alt="05 New password" src="https://github.com/user-attachments/assets/0c6101bc-8094-432d-9c9a-fcf39dc5b994" />
 
 *05 Choose a new password*
 
-<img width="1280" height="932" alt="05b New password error" src="https://github.com/user-attachments/assets/9fe59676-50bf-474d-b40c-6c646f934d40" />
+<img width="1280" alt="05b New password error" src="https://github.com/user-attachments/assets/9fe59676-50bf-474d-b40c-6c646f934d40" />
 
 *05b New password too short*
 
 ## 2. Implemented screens
 
-<img width="936" height="392" alt="8-4-login-wrong-password" src="https://github.com/user-attachments/assets/cc8039d9-8d99-4941-bad6-2eecec01dbb8" />
+<img width="936" alt="8-4-login-wrong-password" src="https://github.com/user-attachments/assets/cc8039d9-8d99-4941-bad6-2eecec01dbb8" />
 
 *Login with an error message*
 
-<img width="1161" height="431" alt="8-5-register-otp" src="https://github.com/user-attachments/assets/4a582701-4dce-4cec-ac57-f76d0772abf3" />
+<img width="1161" alt="8-5-register-otp" src="https://github.com/user-attachments/assets/4a582701-4dce-4cec-ac57-f76d0772abf3" />
 
 *Register, step 2: OTP verification*
 
-<img width="1024" height="399" alt="8-6-password-reset" src="https://github.com/user-attachments/assets/9c9f765a-8ff4-4f3c-b233-4c31ada1defa" />
+<img width="1024" alt="8-6-password-reset" src="https://github.com/user-attachments/assets/9c9f765a-8ff4-4f3c-b233-4c31ada1defa" />
 
 *Password reset, step 1*
 
-<img width="1430" height="655" alt="8-7-home" src="https://github.com/user-attachments/assets/e5cc3c61-7458-4526-831f-49c123f57574" />
+<img width="1430" alt="8-7-home" src="https://github.com/user-attachments/assets/e5cc3c61-7458-4526-831f-49c123f57574" />
 
 *Faculty home after login*
 
-<img width="314" height="618" alt="7-2-login-mobile" src="https://github.com/user-attachments/assets/f18a5aca-c2fa-4eb0-aacc-c54f15a34f34" />
+<img width="314" alt="7-2-login-mobile" src="https://github.com/user-attachments/assets/f18a5aca-c2fa-4eb0-aacc-c54f15a34f34" />
 
 *Login page on a phone (Chrome device toolbar, iPhone 12 Pro)*
 

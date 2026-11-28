@@ -9,9 +9,9 @@ Part of the UI design work in [[F1 F2 (Abdullah Al Zubair)]]. Evaluation of the 
 | Login | 100 | 96 | 0 | 2 |
 | Register | 100 | 96 | not run | not run |
  
-<img width="1421" height="653" alt="8-1-lighthouse-login" src="https://github.com/user-attachments/assets/febfd1db-ba66-4ea4-9d1d-bfc96fb23c68" />
-<img width="1432" height="616" alt="8-2-lighthouse-register" src="https://github.com/user-attachments/assets/42f6859f-3fc5-45ab-b1ab-3e18de30a414" />
-<img width="1435" height="704" alt="8-3-wave-login" src="https://github.com/user-attachments/assets/b848715b-d3a4-499b-8476-469f32dfeb21" />
+<img width="1421" alt="8-1-lighthouse-login" src="https://github.com/user-attachments/assets/febfd1db-ba66-4ea4-9d1d-bfc96fb23c68" />
+<img width="1432" alt="8-2-lighthouse-register" src="https://github.com/user-attachments/assets/42f6859f-3fc5-45ab-b1ab-3e18de30a414" />
+<img width="1435" alt="8-3-wave-login" src="https://github.com/user-attachments/assets/b848715b-d3a4-499b-8476-469f32dfeb21" />
 Lighthouse gave 100 for accessibility, but WAVE still found two alerts. The tools check different rules, so one tool alone is not enough. This is why we also did the manual review.
  
 ## 2. Manual evaluation (10 heuristics)
@@ -29,10 +29,10 @@ Lighthouse gave 100 for accessibility, but WAVE still found two alerts. The tool
 | 9 | Help users recognize, diagnose, and recover from errors | Error is shown in red next to the form, with "Forgot password?" nearby. The message is the same for a wrong ID and a wrong password (a security choice). Gap: no OTP countdown (F-4). | Good, with trade-off |
 | 10 | Help and documentation | Short hints inside the forms. There is no separate help page. | Minor issue |
  
-<img width="936" height="392" alt="8-4-login-wrong-password" src="https://github.com/user-attachments/assets/d566aa61-3fb0-4457-9520-ea09412acd1f" />
-<img width="1161" height="431" alt="8-5-register-otp" src="https://github.com/user-attachments/assets/27f9c7fb-859c-4bd3-ab6e-24ddadbf56df" />
-<img width="1024" height="399" alt="8-6-password-reset" src="https://github.com/user-attachments/assets/226afc7b-dcd2-4924-a1d7-28cdd886e37d" />
-<img width="1430" height="655" alt="8-7-home" src="https://github.com/user-attachments/assets/85c2cedf-8e50-4101-b4b5-5df1d8bf154d" />
+<img width="936" alt="8-4-login-wrong-password" src="https://github.com/user-attachments/assets/d566aa61-3fb0-4457-9520-ea09412acd1f" />
+<img width="1161" alt="8-5-register-otp" src="https://github.com/user-attachments/assets/27f9c7fb-859c-4bd3-ab6e-24ddadbf56df" />
+<img width="1024" alt="8-6-password-reset" src="https://github.com/user-attachments/assets/226afc7b-dcd2-4924-a1d7-28cdd886e37d" />
+<img width="1430" alt="8-7-home" src="https://github.com/user-attachments/assets/85c2cedf-8e50-4101-b4b5-5df1d8bf154d" />
 
 ## 3. Findings
  

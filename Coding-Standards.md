@@ -58,7 +58,7 @@ Settings: flake8 and black use line length 88 and skip `migrations`; pylint uses
 
 On 23 Nov 2026, after the Register and Login/Logout/Reset password features were merged, all three tools found no problems:
 
-<img width="992" height="135" alt="07-1-lint-checks" src="https://github.com/user-attachments/assets/775deb72-aaf2-44fd-b28c-5e2816ba263b" />
+<img width="992" alt="07-1-lint-checks" src="https://github.com/user-attachments/assets/775deb72-aaf2-44fd-b28c-5e2816ba263b" />
 
 | Tool | Result |
 |---|---|

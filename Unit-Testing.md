@@ -51,7 +51,7 @@ It also tests the checker itself with deliberately wrong sample code.
 | Branches | 76, 0 partly covered |
 | Total coverage | 100% |
 
-<img width="1076" height="344" alt="11-1-tests-and-coverage" src="https://github.com/user-attachments/assets/e210457a-26ea-4dd7-b702-247f4b3bde3e" />
+<img width="1076" alt="11-1-tests-and-coverage" src="https://github.com/user-attachments/assets/e210457a-26ea-4dd7-b702-247f4b3bde3e" />
 
 ## 6. Black box and white box testing
 

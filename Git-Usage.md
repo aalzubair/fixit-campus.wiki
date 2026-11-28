@@ -10,7 +10,7 @@ All work is done in branches and merged into `main` through pull requests (PRs).
 
 ## 2. Pull requests
 
-<img width="477" height="499" alt="Screenshot 2026-11-28 at 6 43 12 pm" src="https://github.com/user-attachments/assets/5e9ce5f1-224f-4a93-9c0f-17d0802ae440" />
+<img width="477" alt="Screenshot 2026-11-28 at 6 43 12 pm" src="https://github.com/user-attachments/assets/5e9ce5f1-224f-4a93-9c0f-17d0802ae440" />
 
 _Closed pull requests (as of 28 November 2026): 19 in total, 17 merged and 2 closed without merging_
 
@@ -42,13 +42,13 @@ Note on PR #1: This pull request was merged without a review. It added our initi
 
 ## 3. A review in practice
 
-<img width="616" height="661" alt="10-3-pr5-review-conversation" src="https://github.com/user-attachments/assets/fabb12da-9a07-4372-8ce1-905eb6460147" />
+<img width="616" alt="10-3-pr5-review-conversation" src="https://github.com/user-attachments/assets/fabb12da-9a07-4372-8ce1-905eb6460147" />
 
 On PR #5, the reviewer grouped the comments into A (fix before approval), B (important suggestions), and C (suggestions, not mandatory). The PR also links its Trello card.
 
 ## 4. Branches
 
-<img width="982" height="183" alt="Screenshot 2026-11-28 at 6 43 28 pm" src="https://github.com/user-attachments/assets/f915cffa-1d14-4dc1-8295-b1d7d24da4c6" />
+<img width="982" alt="Screenshot 2026-11-28 at 6 43 28 pm" src="https://github.com/user-attachments/assets/f915cffa-1d14-4dc1-8295-b1d7d24da4c6" />
 
 _Branches (as of 28 November 2026)_
 
@@ -60,7 +60,7 @@ _Branches (as of 28 November 2026)_
 
 ## 5. Commit history
 
-<img width="903" height="417" alt="10-4-git-log-graph" src="https://github.com/user-attachments/assets/ed79a783-83f4-4c1c-a110-b23f8ab648f3" />
+<img width="903" alt="10-4-git-log-graph" src="https://github.com/user-attachments/assets/ed79a783-83f4-4c1c-a110-b23f8ab648f3" />
 
 _Example from F1 (as of 23 November 2026)_
 
@@ -68,7 +68,7 @@ The F1 code was built in four stages, each stage one commit, followed by a revie
 
 ## 6. Branch protection
 
-<img width="459" height="626" alt="10-6-main-ruleset" src="https://github.com/user-attachments/assets/d0d2a99b-c649-457b-a267-167de3e569d9" />
+<img width="459" alt="10-6-main-ruleset" src="https://github.com/user-attachments/assets/d0d2a99b-c649-457b-a267-167de3e569d9" />
 
 The `protect-main` ruleset is active for everyone, with no one on the bypass list. A change can reach `main` only through a pull request that has 1 approval. It also blocks force pushes and deleting `main`.
 

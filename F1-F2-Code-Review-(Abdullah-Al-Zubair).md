@@ -5,7 +5,7 @@ This page records the code reviews of features F1 and F2 and the member name cha
 ## 1. Findings
 
 The AI review produced 13 findings with a checklist verdict for each of the seven areas:
-<img width="1219" height="676" alt="9-5-review-findings-file" src="https://github.com/user-attachments/assets/da7ce632-3fd7-4a87-a683-8ac07c777291" />
+<img width="1219" alt="9-5-review-findings-file" src="https://github.com/user-attachments/assets/da7ce632-3fd7-4a87-a683-8ac07c777291" />
 
 We fixed or accepted them as follows:
 
@@ -23,13 +23,13 @@ We fixed or accepted them as follows:
 ### Evidence for findings 1 to 3
 This is one diff from commit `43fa2e7`. It shows the new `_missing_otp_message` helper (finding 1), `_check_otp` no longer marking the OTP used (finding 2), and `RegistrationError` renamed to `ServiceError` (finding 3).
 
-<img width="1268" height="649" alt="9-1-finding-expired-otp-fix" src="https://github.com/user-attachments/assets/2fc0f5df-9948-4782-b8ed-fb9e1e4cbf6c" />
+<img width="1268" alt="9-1-finding-expired-otp-fix" src="https://github.com/user-attachments/assets/2fc0f5df-9948-4782-b8ed-fb9e1e4cbf6c" />
 
 ### Evidence for finding 7
-<img width="1169" height="632" alt="9-6-pylint-too-many-methods" src="https://github.com/user-attachments/assets/aedf6d3c-8190-4a00-a4bb-895102eea838" />
+<img width="1169" alt="9-6-pylint-too-many-methods" src="https://github.com/user-attachments/assets/aedf6d3c-8190-4a00-a4bb-895102eea838" />
 
 ### Evidence for finding 8
-<img width="1281" height="473" alt="9-4-pylint-line-too-long" src="https://github.com/user-attachments/assets/6fa6f264-623a-4756-8419-92d4a2a67f97" />
+<img width="1281" alt="9-4-pylint-line-too-long" src="https://github.com/user-attachments/assets/6fa6f264-623a-4756-8419-92d4a2a67f97" />
 
 ## 2. Teammate review
 

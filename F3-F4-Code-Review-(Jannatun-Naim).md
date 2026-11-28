@@ -184,4 +184,4 @@ The evidence should show:
 4. The updated branch and relevant commits.
 
 ![Pull request review evidence](https://github.com/user-attachments/assets/eeccddc9-d9df-4a2e-aba2-f9b23b7b92e0)
-<img width="925" height="346" alt="image" src="https://github.com/user-attachments/assets/645e33f4-6516-48f1-b7d0-857c71c6640c" />
+<img width="925" alt="image" src="https://github.com/user-attachments/assets/645e33f4-6516-48f1-b7d0-857c71c6640c" />
